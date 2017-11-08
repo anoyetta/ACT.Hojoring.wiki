@@ -3,7 +3,7 @@
 ## Getting Started
 * [SpecialSpellTimer](./SpecialSpellTimer)  
 * [UltraScouter](./UltraScouter)  
-* [TTSYukkuri](./TTSYukkuri)  
+* [TTSYukkuri](./Yukkuri)  
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
