@@ -583,7 +583,7 @@ AOE ➡ Shiro Yamaoka
 
 <tr><td>マッチングワード</td>
 <td>
-<code>00:....:(?&lt;target&gt;.+?>)に「サンダーウィング」の効果</code>
+<code>(?&lt;target&gt;.+?>)に「サンダーウィング」の効果</code>
 </td></tr>
 
 <tr><td>正規表現</td>
@@ -610,10 +610,10 @@ AOE ➡ Shiro Yamaoka
 と表示されます。</p>
 <p>さらに応用を効かせて
 <pre>
-00:....:(?&lt;target&gt;&lt;2ex&gt;|&lt;3ex&gt;|&lt;4ex&gt;|&lt;5ex&gt;|&lt;6ex&gt;|&lt;7ex&gt;|&lt;8ex&gt;)に「サンダーウィング」の効果
+(?&lt;target&gt;&lt;2ex&gt;|&lt;3ex&gt;|&lt;4ex&gt;|&lt;5ex&gt;|&lt;6ex&gt;|&lt;7ex&gt;|&lt;8ex&gt;)に「サンダーウィング」の効果
 </pre>
 <pre>
-00:....:(?&lt;target&gt;&lt;mex&gt;)に「サンダーウィング」の効果
+(?&lt;target&gt;&lt;mex&gt;)に「サンダーウィング」の効果
 </pre>
 と自分以外と自分を分けて2つのテロップを定義することで、アラートを分けたり表示方法を分けることが出来ます。</p>
 </td></tr>
