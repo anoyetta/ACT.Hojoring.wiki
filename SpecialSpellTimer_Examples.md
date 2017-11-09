@@ -19,7 +19,7 @@
 
 <tr><td>マッチングワード</td>
 <td>
-<code>1A:(?&lt;victim&gt;.+?) gains the effect of (?&lt;effect&gt;バイオ|バイオラ|バイオガ) from &lt;mex&gt; for (?&lt;duration&gt;\d+)</code>
+<code>1A:(?&lt;victim&gt;.+?) gains the effect of (?&lt;effect&gt;バイオ|バイオラ|バイオガ) from &lt;mex&gt; for (?&lt;duration&gt;[0-9\.]+)</code>
 </td></tr>
 
 <tr><td>正規表現</td>
@@ -50,7 +50,7 @@
 と表示されます。</p>
 <p>またインスタンス化にチェックを入れることで名前の異なる対象に対して使用したときにそれらを個別に表示させます。バイオ等はベインで複数対象に拡散するため表示が多すぎてしまう場合があります。その場合はインスタンス化のチェックを外せば最後にかけた対象だけを管理するようになります。</p>
 <p>エアロ、サンダー、ミアズマ に対しても同様に設定することが出来ます。例えば</p>
-<p><code>1A:(?&lt;victim&gt;.+?) gains the effect of (?&lt;effect&gt;バイオ|バイオラ|バイオガ|エアロ|エアロラ|エアロガ|ミアズマ|ミアズラ|ミアズガ|ゴアブレード|コンパス|コンパラ|サンダー|サンダラ|サンダガ|サンダジャ) from &lt;mex&gt; for (?&lt;duration&gt;\d+)</code></p>
+<p><code>1A:(?&lt;victim&gt;.+?) gains the effect of (?&lt;effect&gt;バイオ|バイオラ|バイオガ|エアロ|エアロラ|エアロガ|ミアズマ|ミアズラ|ミアズガ|ゴアブレード|コンパス|コンパラ|サンダー|サンダラ|サンダガ|サンダジャ) from &lt;mex&gt; for (?&lt;duration&gt;[0-9\.]+)</code></p>
 <p>このようにあらゆるDoTを詰め込んでも動作します。スキル名、対象、効果時間は動的に拾われるため問題なく表示されます。ただし、スペルの設定としては1つになるため色やフォントなどはすべて同じ設定が適用されることになります。</p>
 </td></tr>
 </table>
@@ -75,7 +75,7 @@
 
 <tr><td>マッチングワード</td>
 <td>
-<code>1A:&lt;TANK&gt; gains the effect of (?&lt;effect&gt;リジェネ|アスペクト・ベネフィク) from &lt;mex&gt; for (?&lt;duration&gt;\d+)</code>
+<code>1A:&lt;TANK&gt; gains the effect of (?&lt;effect&gt;リジェネ|アスペクト・ベネフィク) from &lt;mex&gt; for (?&lt;duration&gt;[0-9\.]+)</code>
 </td></tr>
 
 <tr><td>正規表現</td>
@@ -114,7 +114,7 @@
 
 <tr><td>1つ目のマッチングワード</td>
 <td>
-<code>1A:&lt;TANK1&gt; gains the effect of ノクターナルフィールド from &lt;mex&gt; for (?&lt;duration&gt;\d+)</code>
+<code>1A:&lt;TANK1&gt; gains the effect of ノクターナルフィールド from &lt;mex&gt; for (?&lt;duration&gt;[0-9\.]+)</code>
 </td></tr>
 
 <tr><td>1つ目の延長1</td>
@@ -129,7 +129,7 @@
 
 <tr><td>2つ目のマッチングワード</td>
 <td>
-<code>1A:&lt;TANK2&gt; gains the effect of ノクターナルフィールド from &lt;mex&gt; for (?&lt;duration&gt;\d+)</code>
+<code>1A:&lt;TANK2&gt; gains the effect of ノクターナルフィールド from &lt;mex&gt; for (?&lt;duration&gt;[0-9\.]+)</code>
 
 <tr><td>2つ目の延長1</td>
 <td>
@@ -171,7 +171,7 @@
 
 <tr><td>マッチングワード</td>
 <td>
-<code>1A:&lt;mex&gt; gains the effect of (?&lt;effect&gt;桃園結義|竜の左眼|バトルボイス|エギの加護|エンボルデン|フェイウィンド|アーゼマの均衡|オシュオンの矢|ハルオーネの槍) from (?&lt;user&gt;.+?) for (?&lt;duration&gt;\d+) Seconds</code>
+<code>1A:&lt;mex&gt; gains the effect of (?&lt;effect&gt;桃園結義|竜の左眼|バトルボイス|エギの加護|エンボルデン|フェイウィンド|アーゼマの均衡|オシュオンの矢|ハルオーネの槍) from (?&lt;user&gt;.+?) for (?&lt;duration&gt;[0-9\.]+) Seconds</code>
 </td></tr>
 
 <tr><td>正規表現</td>
@@ -215,7 +215,7 @@
 
 <tr><td>マッチングワード</td>
 <td>
-<code>1A:(?&lt;target&gt;.+?) gains the effect of (?&lt;effect&gt;斬属性耐性低下|突属性耐性低下|被ダメージ上昇|連環計) from (?&lt;user&gt;.+?) for (?&lt;duration&gt;\d+) Seconds</code>
+<code>1A:(?&lt;target&gt;.+?) gains the effect of (?&lt;effect&gt;斬属性耐性低下|突属性耐性低下|被ダメージ上昇|連環計) from (?&lt;user&gt;.+?) for (?&lt;duration&gt;[0-9\.]+) Seconds</code>
 </td></tr>
 
 <tr><td>正規表現</td>
@@ -610,7 +610,7 @@ AOE ➡ Shiro Yamaoka
 と表示されます。</p>
 <p>さらに応用を効かせて
 <pre>
-(?&lt;target&gt;&lt;2ex&gt;|&lt;3ex&gt;|&lt;4ex&gt;|&lt;5ex&gt;|&lt;6ex&gt;|&lt;7ex&gt;|&lt;8ex&gt;)に「サンダーウィング」の効果
+00:....:(?&lt;target&gt;&lt;2ex&gt;|&lt;3ex&gt;|&lt;4ex&gt;|&lt;5ex&gt;|&lt;6ex&gt;|&lt;7ex&gt;|&lt;8ex&gt;)に「サンダーウィング」の効果
 </pre>
 <pre>
 (?&lt;target&gt;&lt;mex&gt;)に「サンダーウィング」の効果
