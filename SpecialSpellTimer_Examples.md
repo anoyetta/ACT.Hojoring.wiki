@@ -583,7 +583,7 @@ AOE ➡ Shiro Yamaoka
 
 <tr><td>マッチングワード</td>
 <td>
-<code>(?&lt;target&gt;.+?>)に「サンダーウィング」の効果</code>
+<code>(?&lt;target&gt;.+?)に「サンダーウィング」の効果</code>
 </td></tr>
 
 <tr><td>正規表現</td>
