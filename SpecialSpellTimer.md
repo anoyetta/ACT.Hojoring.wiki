@@ -64,6 +64,18 @@ ex. プレイヤーが Naoki Yoshida の例<br />
 </tr>
 
 <tr>
+<td>&lt;nex&gt;</td>
+<td>
+パーティの自分以外のメンバにマッチします。<br />
+正規表現をONにしてください。<br />
+<br />
+ex. プレイヤーが Naoki Yoshida の例<br />
+(?<_nex>Taro Yamada|Jiro Sato|Saburo Suzuki)<br />
+に置換わってマッチングされます。
+</td>
+</tr>
+
+<tr>
 <td>&lt;2ex&gt;～&lt;8ex&gt;</td>
 <td>
 &lt;2&gt;～&lt;8&gt;の拡張版です。フルネーム、イニシャルを問わずプレイヤーにマッチします。<br />
