@@ -610,7 +610,7 @@ AOE ➡ Shiro Yamaoka
 と表示されます。</p>
 <p>さらに応用を効かせて
 <pre>
-(?&lt;target&gt;&lt;2ex&gt;|&lt;3ex&gt;|&lt;4ex&gt;|&lt;5ex&gt;|&lt;6ex&gt;|&lt;7ex&gt;|&lt;8ex&gt;)に「サンダーウィング」の効果
+(?&lt;target&gt;&lt;nex&gt;)に「サンダーウィング」の効果
 </pre>
 <pre>
 (?&lt;target&gt;&lt;mex&gt;)に「サンダーウィング」の効果
