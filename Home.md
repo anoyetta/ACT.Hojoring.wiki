@@ -4,6 +4,7 @@
 * [SpecialSpellTimer](./SpecialSpellTimer)  
 * [UltraScouter](./UltraScouter)  
 * [TTSYukkuri](./Yukkuri)  
+    * [Setup Discord BOT](./Discord)
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
