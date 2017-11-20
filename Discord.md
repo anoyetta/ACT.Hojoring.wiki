@@ -59,7 +59,7 @@ DISCORD への通知は BOT を通じて行います。下記の手順で DISCOR
 の形式で通知されます。
 
 * Also completion  
-完了時にも DISCORD にテキスト通知を送るか否か。
+完了時にも DISCORD にテキスト通知を送るか否か。  
 スペル名 [Ready|Over]  
 の形式で通知されます。
 
