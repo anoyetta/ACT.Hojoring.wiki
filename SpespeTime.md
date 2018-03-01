@@ -11,7 +11,7 @@
 [![DEMO](http://img.youtube.com/vi/9cKPOMP9I1g/0.jpg)](http://www.youtube.com/watch?v=9cKPOMP9I1g)
 
 ## 使い方
-1. resources\timeline フォルダにタイムラインの定義ファイルを作る
+1. resources\timeline フォルダにタイムラインの定義ファイルを作る  
 作り方は下記を参考にしてください。
     * [定義ファイルの書き方](https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample/ExampleTimeline1.Reference.xml)
     * [次元の狭間オメガ零式：シグマ編3 のサンプル](https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample/Sigmascape_V3.0_Savage.xml)
