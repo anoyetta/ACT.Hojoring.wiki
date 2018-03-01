@@ -31,6 +31,27 @@
 * もっと細かく編集したいときは ResourcesDictionary を編集してください
 かなり詳細に変更できますがそれなりのプログラミング知識が必要になります。WPF, XAML 等のキーワードで調べてみてください。
 
+## スペル・テロップとの連携
+スペスペたいむは通知の有無に関わらず下記のような形式のログを出力します。
+<pre>
+// アクティビティの場合
+00:0038:[TL] Notice from TL. name={name}, text={text}, notice={notice}, offset={notice-o}
+
+例)
+00:0038:[TL] Notice from TL. name=デスセンテンス, text=デスセンテンス, notice=デスセンテンスまで、あと5秒。, offset=-5.0
+
+
+// トリガ場合
+00:0038:[TL] Notice from TL. name={name}, text={text}, notice={notice}
+
+例)
+00:0038:[TL] Notice from TL. name=ツイスター, text=ツイスター, notice=ツイスター
+</pre>
+これらをスペル・テロップのキーワードに指定することでタイムラインの進行に合せてスペル・テロップを表示させることが出来ます。  
+  
+例) スペルの高度なレイアウトを使用して散開図を表示する  
+例) 危険度の高いギミックについてテロップで予告を強調する  
+
 ## 配置の注意
 resources フォルダを探す優先順位は下記の通りになっています。
 1. EntryAssembly の配下の resources フォルダ
