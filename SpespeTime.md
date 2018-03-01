@@ -41,7 +41,7 @@
 00:0038:[TL] Notice from TL. name=デスセンテンス, text=デスセンテンス, notice=デスセンテンスまで、あと5秒。, offset=-5.0
 
 
-// トリガ場合
+// トリガの場合
 00:0038:[TL] Notice from TL. name={name}, text={text}, notice={notice}
 
 例)
