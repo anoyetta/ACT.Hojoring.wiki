@@ -54,12 +54,12 @@
 
 ## 配置の注意
 resources フォルダを探す優先順位は下記の通りになっています。
-1. EntryAssembly の配下の resources フォルダ
-2. ExecutingAssembly の配下の resources フォルダ
+1. EntryAssembly の配下の resources フォルダ  
+2. ExecutingAssembly の配下の resources フォルダ  
 すなわち、ACT本体の配下に resources がある場合はそちらを優先します。スペスペTLの追加によって resources 配下には timeline フォルダと styles フォルダが追加されました。自分の環境に合わせて配置してください。
 
 ## timeline フォルダの場所を変えたい
-下記を指定すると任意の場所に変更できます。
+下記を指定すると任意の場所に変更できます。  
 ```xml
 <!-- ACT.SpecialSpellTimer.config の抜粋 -->
 <Settings 
