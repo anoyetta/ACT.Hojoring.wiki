@@ -18,12 +18,12 @@
     * [その他サンプル置き場 (GitHub)](https://github.com/anoyetta/ACT.SpecialSpellTimer/tree/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample)
     * [その他サンプル置き場 (Google Drive)](https://drive.google.com/drive/folders/16dkMWGKpzZ4bFbM-5xA-jCDgDfoVQWn7?usp=sharing)
 
-2. タイムラインマネージャで読み込む
+2. タイムラインマネージャで読み込む  
 
-3. 該当ゾーンにいく
+3. 該当ゾーンにいく  
 該当ゾーンにいくと自動的にロードされます。
 
-4. カウントダウン付きで戦闘する
+4. カウントダウン付きで戦闘する  
 カウントダウンを検知してタイムラインを自動的に開始します。
 
 ## 見た目の編集
