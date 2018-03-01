@@ -2,9 +2,10 @@
 
 ## Getting Started
 * [SpecialSpellTimer](./SpecialSpellTimer)  
+    * [SPESPE Time](./SpespeTime)
 * [UltraScouter](./UltraScouter)  
 * [TTSYukkuri](./Yukkuri)  
-    * [Setup Discord BOT](./Discord)
+    * [Setup DISCORD BOT](./Discord)
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
