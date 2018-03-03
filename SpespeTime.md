@@ -16,7 +16,7 @@
     * [定義ファイルの書き方](https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample/ExampleTimeline1.Reference.xml)
     * [次元の狭間オメガ零式：シグマ編3 のサンプル](https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample/Sigmascape_V3.0_Savage.xml)
     * [その他サンプル置き場 (GitHub)](https://github.com/anoyetta/ACT.SpecialSpellTimer/tree/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample)
-    * [その他サンプル置き場 (Google Drive)](https://drive.google.com/drive/folders/16dkMWGKpzZ4bFbM-5xA-jCDgDfoVQWn7?usp=sharing)
+    * [その他サンプル置き場 (Google Drive)](https://drive.google.com/open?id=1nPBuqd8z3jzk0RDOx6NqK6NYUoy08_k-)
 
 2. タイムラインマネージャで読み込む  
 
