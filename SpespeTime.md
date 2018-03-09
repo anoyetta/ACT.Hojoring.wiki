@@ -73,6 +73,7 @@ resources フォルダを探す優先順位は下記の通りになっていま�
 </Settings>
 ```
 ## スペスペたいむ分析
+![overview](https://github.com/anoyetta/ACT.Hojoring/blob/master/images/timeline_analyze_overview.png?raw=true)
 スペスペたいむの定義ファイルを作成するための補助機能として戦闘ログをフィルタリングし、基点からの相対時間等を分析します。
 * 自動分析をONにすると、カウントダウン付きの本格戦闘時に敵の行動を記録します
 * 戦闘の終了は全滅または「ロットしてください」などの戦闘終了時に発生するログをトリガにしています
