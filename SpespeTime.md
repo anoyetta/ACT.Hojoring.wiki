@@ -18,7 +18,7 @@
     * [その他サンプル置き場 (GitHub)](https://github.com/anoyetta/ACT.SpecialSpellTimer/tree/master/ACT.SpecialSpellTimer.Core/resources/timeline/sample)
     * [その他サンプル置き場 (Google Drive)](https://drive.google.com/drive/folders/1nPBuqd8z3jzk0RDOx6NqK6NYUoy08_k-?usp=sharing)
 
-2. タイムラインマネージャで読み込む  
+2. スペスペたいむ（時計アイコンのタブ） で読み込む  
 
 3. 該当ゾーンにいく  
 該当ゾーンにいくと自動的にロードされます。
