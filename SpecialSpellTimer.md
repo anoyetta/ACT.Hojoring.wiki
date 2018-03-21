@@ -88,18 +88,16 @@ ex. パーティリストの2番目が Naoki Yoshida の例<br />
 </tr>
 
 <tr>
-<td>&lt;t&gt;</td>
-<td>負荷が高いため搭載できません</td>
-</tr>
-
-<tr>
-<td>&lt;tt&gt;</td>
-<td>負荷が高いため搭載できません</td>
-</tr>
-
-<tr>
-<td>&lt;ft&gt;</td>
-<td>負荷が高いため搭載できません</td>
+<td>&lt;pc&gt;</td>
+<td>
+パーティ内のいずれかのメンバにマッチします。<br />
+(&lt;mex&gt;|&lt;nex&gt;) と同様の動作になります。<br />
+正規表現をONにしてください。<br />
+<br />
+ex. プレイヤーが Naoki Yoshida の例<br />
+(?<_pc>Naoki Yoshida|Taro Yamada|Jiro Sato|Saburo Suzuki)<br />
+に置換わってマッチングされます。
+</td>
 </tr>
 
 <tr>
@@ -177,13 +175,16 @@ ex.<br />
 <br />
 <br />
 
+### &lt;1&gt;～&lt;8&gt; がゲームの順序と一致しない
+resources/PCOrder.txt を編集して、ソート順を設定してください。
+
 ## 俺の歌を聞かせたい
-resources/wav にwaveファイルを投入するとスペスペで使用できるようになります  
+resources/wav にwaveファイルを投入するとスペスペで使用できるようになります。
 
 # テキストコマンド
-FF14の内部からテキストコマンドで一部の機能を制御できます  
+FF14の内部からテキストコマンドで一部の機能を制御できます。  
 /e コマンド  
-の書式でコマンドを発行してください  
+の書式でコマンドを発行してください。  
 
 例) 全てのスペルを無効にする  
 /e /spespe changeenabled spells all false  
@@ -251,11 +252,6 @@ FF14の内部からテキストコマンドで一部の機能を制御できま�
 <tr>
 <td>/spespe changeenabled telops all true</td>
 <td>全てのテロップを有効にする。falseで無効</td>
-</tr>
-
-<tr>
-<td>/spespe analyze on</td>
-<td>戦闘ログの収集を有効にする。offで無効</td>
 </tr>
 
 <tr>
