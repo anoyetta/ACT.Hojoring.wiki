@@ -34,8 +34,9 @@
 まずはスペスペでログを収集します。ヒットさせたいログが出力されていることを確認し、そのテキストを対象にして自分の書いた正規表現を前述のテストツールでテストします。これが基本です。  
 仮にプログラマだったとしても複雑な文字列に対してはテストしながらパターンを作ります。よって誰かに質問する場合も検査したいテキストを添えて「このテキストに対してこのパターンで正規表現を設定したがマッチしない」と質問するとよいでしょう。
 
-## ゲーム内のプレースホルダは使えないの？
-一部は使えるように対応しています
+## ゲーム内の &lt;me&gt; のようなプレースホルダは使えないの？
+ゲーム内のプレースホルダとは異なりますが同等もしくは拡張子たものを独自に搭載しています。  
+マッチング等に使用可能なプレースホルダを下表に示します。
 
 <table>
 <tr>
@@ -157,29 +158,29 @@ Hachiro Mitsuoka (黒魔道士)<br />
 &lt;TANK&gt; は正規表現の (?&lt;_TANK&gt;Taro Yamada|Jiro Sato) に置換わってマッチングされます。<br />
 &lt;TANK1&gt; は正規表現の (?&lt;_TANK1&gt;Taro Yamada) に置換わってマッチングされます。<br />
 ex.<br />
-&lt;TANK&gt → (?&lt;_TANK&gt;Taro Yamada|Jiro Sato)<br />
-&lt;TANK1&gt → (?&lt;_TANK&gt;Taro Yamada)<br />
-&lt;HEALER&gt → (?&lt;_HEALER&gt;Sabro Suzuki|Sabro Suzuki)<br />
-&lt;HEALER1&gt → (?&lt;_HEALER&gt;Sabro Suzuki)<br />
-&lt;DPS&gt → (?&lt;_DPS&gt;Goro Toyota|Rokuro Nissan|Shichiro Mazda|Hachiro Mitsuoka)<br />
-&lt;DPS1&gt → (?&lt;_DPS&gt;Goro Toyota)<br />
-&lt;MELEE&gt → (?&lt;_MELEE&gt;Goro Toyota|Rokuro Nissan)<br />
-&lt;RANGE&gt → (?&lt;_RANGE&gt;Shichiro Mazda)<br />
-&lt;MAGIC&gt → (?&lt;_MAGIC&gt;Hachiro Mitsuoka)<br />
+&lt;TANK&gt; → (?&lt;_TANK&gt;Taro Yamada|Jiro Sato)<br />
+&lt;TANK1&gt; → (?&lt;_TANK&gt;Taro Yamada)<br />
+&lt;HEALER&gt; → (?&lt;_HEALER&gt;Sabro Suzuki|Sabro Suzuki)<br />
+&lt;HEALER1&gt; → (?&lt;_HEALER&gt;Sabro Suzuki)<br />
+&lt;DPS&gt; → (?&lt;_DPS&gt;Goro Toyota|Rokuro Nissan|Shichiro Mazda|Hachiro Mitsuoka)<br />
+&lt;DPS1&gt; → (?&lt;_DPS&gt;Goro Toyota)<br />
+&lt;MELEE&gt; → (?&lt;_MELEE&gt;Goro Toyota|Rokuro Nissan)<br />
+&lt;RANGE&gt; → (?&lt;_RANGE&gt;Shichiro Mazda)<br />
+&lt;MAGIC&gt; → (?&lt;_MAGIC&gt;Hachiro Mitsuoka)<br />
 <br />
 </td>
 </tr>
 
 </table>
-各種プレースホルダの詳細はゲーム実行中に Log タブで確認出来ます。    
+各種プレースホルダの詳細はゲーム実行中に Infomation タブで確認出来ます。    
 <br />
 <br />
 
 ### &lt;1&gt;～&lt;8&gt; がゲームの順序と一致しない
-resources/PCOrder.txt を編集して、ソート順を設定してください。
+resources\PCOrder.txt を編集して、ソート順を設定してください。
 
 ## 俺の歌を聞かせたい
-resources/wav にwaveファイルを投入するとスペスペで使用できるようになります。
+resources\wav にwaveファイルを投入するとスペスペで使用できるようになります。
 
 # テキストコマンド
 FF14の内部からテキストコマンドで一部の機能を制御できます。  
