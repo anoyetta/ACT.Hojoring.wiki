@@ -5,6 +5,7 @@
 見やすさを改善した特別なスペルタイマーです。
 
 ![sample](https://raw.githubusercontent.com/anoyetta/ACT.SpecialSpellTimer/master/sample.png)  
+Copyright&copy; SQUARE ENIX All rights reserved.
 
 # 使い方
 
