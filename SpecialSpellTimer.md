@@ -270,11 +270,31 @@ FF14の内部からテキストコマンドで一部の機能を制御できま�
 <td>全ての置換を無効にする</td>
 </tr>
 
+<tr>
+<td>/spespe log on</td>
+<td>戦闘ログの記録を有効にする（offで無効にする）</td>
+</tr>
+
+<tr>
+<td>/spespe log open</td>
+<td>戦闘ログファイルを開く</td>
+</tr>
+
+<tr>
+<td>/spespe phonetic "{PCName}" "{Phonetic}"</td>
+<td>PC名にTTS向けの読み仮名を設定する</td>
+</tr>
+
+<tr>
+<td>/spespe pos</td>
+<td>ログにプレイヤーの座標を出力する</td>
+</tr>
+
 </table>
 
 # ライセンス
 三条項BSDライセンス  
-Copryright (c) 2014, anoyetta  
+Copryright (c) 2014-2018, anoyetta  
 https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/LICENSE  
 
 # Special Thanks
