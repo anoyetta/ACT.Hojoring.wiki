@@ -5,7 +5,7 @@
     * [SPESPE Time](./SpespeTime)
 * [UltraScouter](./UltraScouter)  
 * [TTSYukkuri](./Yukkuri)  
-    * [Setup DISCORD BOT](./Discord)
+    * [Setup DISCORD BOT](./DISCORD-BOT)
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
