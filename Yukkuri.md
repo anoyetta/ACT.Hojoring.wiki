@@ -60,7 +60,7 @@ v3.1.0からVOICEROIDにも対応しました。
 Windowsのゲーム向けAPIによる再生。  
 ゲーム向けであるため低遅延及び同時再生に強いのが特徴。ただし方式としては古いためノイズ等が発生しやすく近年のWindowsでは推奨されない再生方式になります。
   
-#### WASAPI（デフォルト）  
+#### WASAPI  
 Windows Vista から搭載された新しいAPIによる再生。  
   
 #### WASAPI (Buffered) ※推奨
@@ -76,7 +76,7 @@ WASAPI (Buffered) では「喋りだしの遅延は一切ありません」。�
 ### DISCORD連携
 DISCORD に対してTTSやWAVEサウンドの再生を飛ばします。  
 DISCORD のBOTとして動作します。  
-設定方法は **[こちら](https://github.com/anoyetta/ACT.Hojoring/wiki/Discord)** を参考にしてください。
+設定方法は **[こちら](https://github.com/anoyetta/ACT.Hojoring/wiki/DISCORD-BOT)** を参考にしてください。
 
 ## 結局何を選べばいいのか？
 * **再生方式**  
