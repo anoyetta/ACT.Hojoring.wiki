@@ -12,4 +12,4 @@
 
 ## Releases
 * **[Lastest release](https://github.com/anoyetta/ACT.Hojoring/releases/latest)**
-* [Pre releases](https://github.com/anoyetta/ACT.Hojoring/releases)
+* [pre-release](https://github.com/anoyetta/ACT.Hojoring/releases)
