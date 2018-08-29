@@ -2,7 +2,7 @@
 「ウルスカ」
 ターゲット、フォーカスターゲット、ターゲットのターゲット、ボスのHPや距離、詠唱状況などをキレイめに表示します。  
 
-![overview](https://github.com/anoyetta/ACT.UltraScouter/blob/master/images/overview.jpg?raw=true)
+![overview](https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.UltraScouter/images/overview.jpg?raw=true)
 <br />
 <br />
 FFXIV_ACT_Pluginに備え付けのもより、見た目・カスタマイズ性を改善しています。  
