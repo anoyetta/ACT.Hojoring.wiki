@@ -292,11 +292,6 @@ FF14の内部からテキストコマンドで一部の機能を制御できま�
 
 </table>
 
-# ライセンス
-三条項BSDライセンス  
-Copryright (c) 2014-2018, anoyetta  
-https://github.com/anoyetta/ACT.SpecialSpellTimer/blob/master/LICENSE  
-
 # Special Thanks
 ・GB19xx様  
 https://github.com/GB19xx/ACT.TPMonitor  
