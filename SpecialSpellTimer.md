@@ -4,7 +4,7 @@
 「スペスペ」
 見やすさを改善した特別なスペルタイマーです。
 
-![sample](https://raw.githubusercontent.com/anoyetta/ACT.SpecialSpellTimer/master/sample.png)  
+![sample](https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.SpecialSpellTimer/images/sample.png?raw=true)  
 
 # 使い方
 
