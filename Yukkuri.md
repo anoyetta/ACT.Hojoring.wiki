@@ -93,12 +93,6 @@ TTSについては好みや予算の問題があるものの、CeVIO Creative St
 
 お金はかけたくないが、ゆっくりの音声が好きになれないという場合は、Amazon Polly がおすすめです。実質的に無料ですし、音声・イントネーション等も高性能です。
 
-### ライセンス
-三条項BSDライセンス  
-Copryright (c) 2014, anoyetta  
-https://github.com/anoyetta/ACT.TTSYukkuri/blob/master/LICENSE  
-ただし配布されたDLLやEXEのリバースエンジニアリングやリソース・変数の解析は禁止します。  
-    
 ### NAudio
 本ソフトは、NAudioライブラリを使用しており、その著作権はMark Heath氏に帰属します。  
 配布元:     http://naudio.codeplex.com/  
