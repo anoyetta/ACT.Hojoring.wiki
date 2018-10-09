@@ -296,6 +296,18 @@ FF14の内部からテキストコマンドで一部の機能を制御できま�
 
 </table>
 
+# TIPS
+## 15, 16 のログ種別について
+15:NetworkAbility  
+16:NetworkAOEAbility  
+となっています。これらのログは以前は重要度が低かったため判定の対象から除外されている場合があります。下図の設定を確認して除外されている場合は判定対象になるように設定を変更してください。
+
+### スペスペ本体（スペル、テロップに対する）設定
+![image](https://user-images.githubusercontent.com/8295826/45938749-c2c82200-c007-11e8-83b2-2a14ca1e0a4b.png)
+
+### スペスペたいむの設定
+![image](https://user-images.githubusercontent.com/8295826/45938725-85fc2b00-c007-11e8-8bbd-55cfd3d1d860.png)
+
 # Special Thanks
 ・GB19xx様  
 https://github.com/GB19xx/ACT.TPMonitor  
