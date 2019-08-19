@@ -99,8 +99,8 @@ TTSについては好みや予算の問題があるものの、CeVIO Creative St
 ライセンス: http://naudio.codeplex.com/license  
     
 ### AquesTalk（いわゆる、ゆっくりボイス）
-本ソフトは、株式会社アクエストの音声合成ライブラリAquesTalk, AqKanji2Koeを使用しており、その著作権は同社に帰属します。  
-営利目的での使用は当該ライブラリの使用ライセンスが必要となります。  
+本ソフトは、株式会社アクエスト（以降、アクエスト）の音声合成ライブラリAquesTalk, AqKanji2Koeを [個人利用](https://www.a-quest.com/licence_free.html) の規定に従ってアクエストの許諾を受けて使用、再頒布を行っております。  
+当該ライブラリを用途外に使用したり、営利目的に使用する場合は別途許諾及び頒布ライセンスが必要になります。
     
 ### VoiceroidUtil
 本ソフトは、VoiceroidUtil, RucheHomeLib をMITライセンスに基づき使用しています。  
