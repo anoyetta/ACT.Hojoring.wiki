@@ -283,6 +283,46 @@
 </td></tr>
 </table>
 
+### パーティー募集
+<table>
+<tr><td>種類</td><td><b>spell</b></td></tr>
+
+ <tr><td>概要</td>
+<td>パーティ募集の検索結果を読み上げさせる
+</td></tr>
+
+ <tr><td>スペル名</td>
+<td><code>パーティ募集</code>
+</td></tr>
+
+ <tr><td>インスタンス化</td>
+<td>false</td></tr>
+
+ <tr><td>マッチングワード</td>
+<td><code>現在パーティ募集は([0-9]+)件、うち詳細検索の条件に見合った募集が([0-9]+)件あります。</code>
+</td></tr>
+
+ <tr><td>正規表現</td>
+<td>true</td></tr>
+
+ <tr><td>リキャスト時間</td>
+<td>0</td></tr>
+
+ <tr><td>延長1</td>
+<td>
+</td></tr>
+
+ <tr><td>延長2</td>
+<td>
+</td></tr>
+
+ <tr><td colspan="2">
+<p>NoticeタブのTTSに下記のような設定をすることで、パーティ募集の詳細検索でヒットした件数を読み上げさせることができます。</p>
+<p>マッチしたときの通知 TTS : <code>パーティーぼしゅう($2)</code></p>
+<img src="https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.SpecialSpellTimer/images/partyfindersetting.png?raw=true" />
+</td></tr>
+</table>
+
 ## テロップの設定例
 ### 敵の技
 <table>
