@@ -1,87 +1,62 @@
 # ***Hojoring FAQ***
 
-------
-
 補助輪(Hojoring)に関するFAQです。
-
 こちらに解決手段がないか確認して、無ければ各種問い合わせ手段を用いて連絡して下さい。
-
-------
-
+***
 * ***Question：*** インストール手順または、セットアップ手順はありますか？
 * ***Answer：*** Hojoringの[Wiki](./Home.md)に案内があります。[^1]
 
 ***
-
-- ***Question：*** FFXIVのアップデート後、ACTやHojoringが動作しなくなった。
-
-- ***Answer：*** FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。
+* ***Question：*** FFXIVのアップデート後、ACTやHojoringが動作しなくなった。
+* ***Answer：*** FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。
   ravahnの対応を待って下さい。(インパクトにもよりますが、数日程度かかります。)
 
 ***
-
-- ***Question：*** FFXIV_ACT_Pluginの動作が怪しい、DPS等が計測できない。
-- ***Answer：*** 開発者であるravahnにコンタクトをとって下さい。[^2]
+* ***Question：*** FFXIV_ACT_Pluginの動作が怪しい、DPS等が計測できない。
+* ***Answer：*** 開発者であるravahnにコンタクトをとって下さい。[^2]
   こちらのFAQはanoyettaが開発したHojoringに関する場所になります。
 
-------
+***
+* ***Question：*** KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
+* ***Answer：*** 開発者であるHibiyasleepにコンタクトをとって下さい。[^3]
 
-- ***Question：*** KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
-
-- ***Answer：*** 開発者であるHibiyasleepにコンタクトをとって下さい。[^3]
-
-------
-
+***
 * ***Question：*** Hojoringのアップデータでアップデートすると以下のような画像が表示され、アップデートできない。
   <img widht="500" alt="hojoring-update" src="./images/HojoringUpdaterError.png">
-
 * ***Answer：*** 必要なファイルが欠けています。
-
   手動でアップデートしましょう。
-
   手動アップデート手順はHojoringの[Wiki](./Home.md)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
 
 ***
-
 * ***Question：*** Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
-
-- ***Answer：*** アップデータの仕様です。
+* ***Answer：*** アップデータの仕様です。
   Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。[^1]
 
-------
-
+***
 * ***Question：*** コンテンツ中に通知する音声がまれに途切れる。
-
 * ***Answer：*** 機能改修されています。最新版(v7.x.x以降)をご利用下さい。
 
 ***
-
 * ***Question：*** プレースホルダが表示されない。他、一部機能が動作しない。
-
 * ***Answer：*** FFXIVのクライアントをDirectX11で起動して下さい。
   ランチャー起動＞CONFIG＞DirectX11モード＞ON
   <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
 
 ***
-
 * ***Question：*** 1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
 * ***Answer：*** 以下例を参考に修正して下さい。
   修正前：`1A:(?<victim>.+?) gains effect ～`
   修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
 
 ***
-
 * ***Question：*** 各種Hojoring関連のオーバーレイが画面に表示されない。
 * ***Answer：*** オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。
   ※座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
 
 ***
-
 * ***Question：*** Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる。
-
 * ***Answer：*** 4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。
   以下手順で回避してください。
-
   1. ACTを終了
   2. `Advanced Combat Tracker.exe`のプロパティを開く
   3. `互換性`→`高DPI設定の変更`→`高DPIスケール設定の上書き`→`高いDPIスケールの動作を上書きします。`をチェック
@@ -89,38 +64,29 @@
   5. ACTを起動
   6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
   7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック
-
   ![HighDPI_Setting.png](./images/HighDPI_Setting.png)
 
 ***
-
 * ***Question：*** Hojoring v7.4.8以降にアップデートすると、ACTがメモリを占有してしまう。
                       HojoringタブのHelpタブを見るとエラーが大量に出力されている。
                       `System.IO.FileNotFoundException`が表示される。
 * ***Answer：*** HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-------
-
+***
 * ***Question：*** 問い合わせ先はどこですか？
-
 * ***Answer：*** 以下のいずれかから連絡して下さい。
   問い合わせの際には、サポート情報ファイルを添えて下さい。
   ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。
-
   - [推奨]GitHub(issue)：[New issue](https://github.com/anoyetta/ACT.Hojoring/issues/new)から報告して下さい。
-
     ※[issue](https://github.com/anoyetta/ACT.Hojoring/issues)に既存の課題・現在の状況を確認できるため、なるべく重複は避けて下さい。
-
   - [推奨]Discord：[Hojoring Forum](https://discord.gg/n6Mut3F)に参加して[#help](https://discordapp.com/channels/347997949109731328/419239235095363584)に報告して下さい。
     AnoyettaやMentor他、有識者が解決に向けて助言します。
     Discordで報告する際は[#rule](https://discordapp.com/channels/347997949109731328/461044388601266177/461333907866910720)または[#rule-en](https://discordapp.com/channels/347997949109731328/497675389456482304/497675545413287936)を参考にしていただけると助かります。
-
   - mail：[anoyetta(at)gmail.com](mailto://anoyetta@gmail.com)
   - twitter：[@anoyetta](https://twitter.com/anoyetta)
 
-------
-
+***
 [^1]: anoyetta推奨環境の構築手順は、anoyettaの[ブログ](https://www.anoyetta.com)に掲載しています。
 [^2]: ravahnの[Discord](https://discord.gg/ahFKcmx)はこちら。
 [^3]: Hibiyasleepの[HP](https://hibiya.moe/)はこちら。
