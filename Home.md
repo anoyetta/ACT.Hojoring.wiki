@@ -19,4 +19,4 @@
 
 ## FQA
 
-- [FAQ](./FAQ./md)
+- [FAQ](./FAQ.md)
