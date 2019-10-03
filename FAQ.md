@@ -13,29 +13,29 @@
 
 ***
 
-- ***Question：***FFXIVのアップデート後、ACTやHojoringが動作しなくなった。
+- ***Question：*** FFXIVのアップデート後、ACTやHojoringが動作しなくなった。
 
-- ***Answer：***FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。
+- ***Answer：*** FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。
   ravahnの対応を待って下さい。(インパクトにもよりますが、数日程度かかります。)
 
 ***
 
-- ***Question：***FFXIV_ACT_Pluginの動作が怪しい、DPS等が計測できない。
-- ***Answer：***開発者であるravahnにコンタクトをとって下さい。[^2]
+- ***Question：*** FFXIV_ACT_Pluginの動作が怪しい、DPS等が計測できない。
+- ***Answer：*** 開発者であるravahnにコンタクトをとって下さい。[^2]
   こちらのFAQはanoyettaが開発したHojoringに関する場所になります。
 
 ------
 
-- ***Question：***KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
+- ***Question：*** KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
 
-- ***Answer：***開発者であるHibiyasleepにコンタクトをとって下さい。[^3]
+- ***Answer：*** 開発者であるHibiyasleepにコンタクトをとって下さい。[^3]
 
 ------
 
-* ***Question：***Hojoringのアップデータでアップデートすると以下のような画像が表示され、アップデートできない。
+* ***Question：*** Hojoringのアップデータでアップデートすると以下のような画像が表示され、アップデートできない。
   <img widht="500" alt="hojoring-update" src="./images/HojoringUpdaterError.png">
 
-* ***Answer：***必要なファイルが欠けています。
+* ***Answer：*** 必要なファイルが欠けています。
 
   手動でアップデートしましょう。
 
@@ -43,44 +43,43 @@
 
 ***
 
-* ***Question：***Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
+* ***Question：*** Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
 
-- ***Answer：***アップデータの仕様です。
+- ***Answer：*** アップデータの仕様です。
   Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。[^1]
 
 ------
 
-* ***Question：***コンテンツ中に通知する音声がまれに途切れる。
+* ***Question：*** コンテンツ中に通知する音声がまれに途切れる。
 
-* ***Answer：***機能改修されています。最新版(v7.x.x以降)をご利用下さい。
+* ***Answer：*** 機能改修されています。最新版(v7.x.x以降)をご利用下さい。
 
 ***
 
-* ***Question：***プレースホルダが表示されない。他、一部機能が動作しない。
+* ***Question：*** プレースホルダが表示されない。他、一部機能が動作しない。
 
-* ***Answer：***FFXIVのクライアントをDirectX11で起動して下さい。
+* ***Answer：*** FFXIVのクライアントをDirectX11で起動して下さい。
   ランチャー起動＞CONFIG＞DirectX11モード＞ON
-
   <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
 
 ***
 
-* ***Question：***1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
-* ***Answer：***以下例を参考に修正して下さい。
+* ***Question：*** 1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
+* ***Answer：*** 以下例を参考に修正して下さい。
   修正前：`1A:(?<victim>.+?) gains effect ～`
   修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
 
 ***
 
-* ***Question：***各種Hojoring関連のオーバーレイが画面に表示されない。
-* ***Answer：***オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。
+* ***Question：*** 各種Hojoring関連のオーバーレイが画面に表示されない。
+* ***Answer：*** オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。
   ※座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
 
 ***
 
-* ***Question：***Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる。
+* ***Question：*** Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる。
 
-* ***Answer：***4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。
+* ***Answer：*** 4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。
   以下手順で回避してください。
 
   1. ACTを終了
@@ -95,17 +94,17 @@
 
 ***
 
-* ***Question：***Hojoring v7.4.8以降にアップデートすると、ACTがメモリを占有してしまう。
+* ***Question：*** Hojoring v7.4.8以降にアップデートすると、ACTがメモリを占有してしまう。
                       HojoringタブのHelpタブを見るとエラーが大量に出力されている。
                       `System.IO.FileNotFoundException`が表示される。
-* ***Answer：***HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。
+* ***Answer：*** HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ------
 
-* ***Question：***問い合わせ先はどこですか？
+* ***Question：*** 問い合わせ先はどこですか？
 
-* ***Answer：***以下のいずれかから連絡して下さい。
+* ***Answer：*** 以下のいずれかから連絡して下さい。
   問い合わせの際には、サポート情報ファイルを添えて下さい。
   ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。
 
