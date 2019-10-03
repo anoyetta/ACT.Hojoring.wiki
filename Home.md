@@ -1,10 +1,13 @@
 # Welcome to the ACT.Hojoring wiki!
 
 ## Getting Started
-* [SpecialSpellTimer](./SpecialSpellTimer)  
+* How to Setup
+    * [ACTおよび補助輪のインストール](https://www.anoyetta.com/entry/hojoring-setup)
+    * [補助輪のアップデート](https://www.anoyetta.com/entry/hojoring-update)
+* [SpecialSpellTimer](./SpecialSpellTimer)
     * [SPESPE Time](./SpespeTime)
-* [UltraScouter](./UltraScouter)  
-* [TTSYukkuri](./Yukkuri)  
+* [UltraScouter](./UltraScouter)
+* [TTSYukkuri](./Yukkuri)
     * [Setup DISCORD BOT](./DISCORD-BOT)
 
 ## Usage
