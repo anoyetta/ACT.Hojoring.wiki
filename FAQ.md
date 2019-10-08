@@ -8,6 +8,21 @@
   anoyetta推奨環境の構築手順は、anoyettaの[ブログ](https://www.anoyetta.com)に掲載しています。
 
 ***
+* ***Question：*** Hojoringの設定をバックアップする方法はありますか？
+* ***Answer：*** HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。
+  ![Advanced_Combat_Tracker_support_info.png](./images/Advanced_Combat_Tracker_support_info.png)
+
+***
+* ***Question：*** Hojoringの設定ファイルはどこにありますか？
+* ***Answer：*** 以下フォルダにあります。
+  - 基本設定 <br>
+      `%appdata%\anoyetta\ACT`
+  - モブリストやTTSDictionary、PCOrder <br>
+      `Hojoring\resources`
+  - Timeline関係
+      `Hojoring\resources\timeline`
+
+***
 * ***Question：*** FFXIVのアップデート後、ACTやHojoringが動作しなくなった。
 * ***Answer：*** FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。<br>
   ravahnの対応を待って下さい。(インパクトにもよりますが、数日程度かかります。)
