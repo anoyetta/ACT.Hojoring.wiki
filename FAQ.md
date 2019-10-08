@@ -93,7 +93,7 @@
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ***
-* ***Question：*** ACTを立ち上げたときに、次のような画像`XML ドキュメント（0,0）でエラーが発生しました。`が表示され正常に起動できない。 <br>
+* ***Question：*** ACTを立ち上げたときに、次のようなエラー`XML ドキュメント（0,0）でエラーが発生しました。`が表示され正常に起動できない。 <br>
 ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
 * ***Answer：*** 前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。 <br>
   設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。
