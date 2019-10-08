@@ -93,6 +93,20 @@
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ***
+* ***Question：*** ACTを立ち上げたときに、次のような画像`XML ドキュメント（0,0）でエラーが発生しました。`が表示され正常に起動できない。 <br>
+![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
+* ***Answer：*** 前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。 <br>
+  設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+```
+　　上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。 <br>
+　　バックアップがなければ、該当ファイルを削除して再度設定をしてください。 <br>
+
+　　尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。 <br>
+　　自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
+
+***
 * ***Question：*** 問い合わせ先はどこですか？
 * ***Answer：*** 以下のいずれかから連絡して下さい。<br>
   問い合わせの際には、サポート情報ファイルを添えて下さい。<br>
