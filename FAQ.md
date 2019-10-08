@@ -19,7 +19,7 @@
       `%appdata%\anoyetta\ACT`
   - モブリストやTTSDictionary、PCOrder <br>
       `Hojoring\resources`
-  - Timeline関係
+  - Timeline関係 <br>
       `Hojoring\resources\timeline`
 
 ***
