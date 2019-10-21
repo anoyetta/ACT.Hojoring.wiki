@@ -3,6 +3,12 @@
 補助輪(Hojoring)に関するFAQです。<br>
 こちらに解決手段がないか確認して、無ければ各種問い合わせ手段を用いて連絡して下さい。
 ***
+* ***Question：*** 中国・韓国リージョンでHojorinは使えますか？
+* ***Answer：*** anoyettaが管理するHojoringでは使えません。<br>
+  anoyettaは中国・韓国リージョンに接続できず十分なデバッグを試行できないため、サポート対象外となっております。<br>
+  中国・韓国リージョンに対応したHojoringがあれば、そちらを使ってください。
+
+***
 * ***Question：*** インストール手順または、セットアップ手順はありますか？
 * ***Answer：*** Hojoringの[Wiki](./Home)に案内があります。<br>
   anoyetta推奨環境の構築手順は、anoyettaの[ブログ](https://www.anoyetta.com)に掲載しています。
