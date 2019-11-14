@@ -68,7 +68,7 @@
   ・old launcher<br>
   <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
   ・new launcher<br>
-  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_new.png">
+  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
 
 ***
 * ***Question：*** 1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
