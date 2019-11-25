@@ -16,32 +16,32 @@
 ## ～ もくじ ～
 
 * Hojoring について
-  - [セットアップ手順はありますか？](#◆セットアップ手順はありますか？)
-  - [Final Fantasy XIV に対する Hojoring の対応範囲は？](#◆Final-Fantasy-XIV-に対する-Hojoring-の対応範囲は？)
-  - [Hojoringの設定ファイルはどこにありますか？](#◆Hojoringの設定ファイルはどこにありますか？)
-  - [Hojoringの設定ファイルを一括でバックアップする機能はありますか？](#◆Hojoringの設定ファイルを一括でバックアップする機能はありますか？)
+  - [セットアップ手順はありますか？](#セットアップ手順はありますか？)
+  - [Final Fantasy XIV に対する Hojoring の対応範囲は？](#Final-Fantasy-XIV-に対する-Hojoring-の対応範囲は？)
+  - [Hojoringの設定ファイルはどこにありますか？](#Hojoringの設定ファイルはどこにありますか？)
+  - [Hojoringの設定ファイルを一括でバックアップする機能はありますか？](#Hojoringの設定ファイルを一括でバックアップする機能はありますか？)
 
 * 関連プラグインについて
-  - [FFXIV_ACT_Plugin](#◆FFXIV_ACT_Plugin)
-  - [OverlayPlugin](#◆OverlayPlugin)
+  - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
+  - [OverlayPlugin](#OverlayPlugin)
 
 * トラブルシューティング
-  - [FFXIVのアップデート後、ACTやHojoringが動作しなくなった](#◆FFXIVのアップデート後、ACTやHojoringが動作しなくなった)
-  - [ACT本体のDPS等が計測できない](#◆ACT本体のDPS等が計測できない)
-  - [OverlayのDPS等が計測できない](#◆OverlayのDPS等が計測できない)
-  - [アップデータに赤い文字が表示される](#◆アップデータに赤い文字が表示される)
-  - [Hojoring以外のdllファイルが消えた](#◆Hojoring以外のdllファイルが消えた)
-  - [プレースホルダが表示されない](#◆プレースホルダが表示されない)
-  - [1Aを用いたテロップなどでPC名にIDが追加されれて通知される](#◆1Aを用いたテロップなどでPC名にIDが追加されれて通知される)
-  - [各種Hojoring関連のオーバーレイが画面に表示されない](#◆各種Hojoring関連のオーバーレイが画面に表示されない)
-  - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#◆Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
-  - [ACTがメモリを占有してしまう](#◆ACTがメモリを占有してしまう)
-  - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#◆HojoringタブのHelpタブを見るとエラーが大量に出力されている)
-  - [`System.IO.FileNotFoundException`が表示される](#◆`System.IO.FileNotFoundException`が表示される)
-  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#◆`XML-ドキュメント（0,0）でエラーが発生しました。`が表示される)
+  - [FFXIVのアップデート後、ACTやHojoringが動作しなくなった](#FFXIVのアップデート後、ACTやHojoringが動作しなくなった)
+  - [ACT本体のDPS等が計測できない](#ACT本体のDPS等が計測できない)
+  - [OverlayのDPS等が計測できない](#OverlayのDPS等が計測できない)
+  - [アップデータに赤い文字が表示される](#アップデータに赤い文字が表示される)
+  - [Hojoring以外のdllファイルが消えた](#Hojoring以外のdllファイルが消えた)
+  - [プレースホルダが表示されない](#プレースホルダが表示されない)
+  - [1Aを用いたテロップなどでPC名にIDが追加されれて通知される](#1Aを用いたテロップなどでPC名にIDが追加されれて通知される)
+  - [各種Hojoring関連のオーバーレイが画面に表示されない](#各種Hojoring関連のオーバーレイが画面に表示されない)
+  - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
+  - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
+  - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
+  - [`System.IO.FileNotFoundException`が表示される](#`System.IO.FileNotFoundException`が表示される)
+  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#`XML-ドキュメント（0,0）でエラーが発生しました。`が表示される)
 
 * お問い合わせ先につて
-  - [お問い合わせ先はこちら](#◆お問い合わせ先はこちら)
+  - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
 
 ## ～ Hojoring について ～
 
