@@ -37,8 +37,8 @@
   - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
   - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
   - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
-  - [`System.IO.FileNotFoundException`が表示される](#System.IO.FileNotFoundExceptionが表示される)
-  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#XML-ドキュメント（0,0）でエラーが発生しました。が表示される)
+  - [System.IO.FileNotFoundException が表示される](#System.IO.FileNotFoundException-が表示される)
+  - [XMLドキュメント(0,0)でエラーが発生しました が表示される](#XMLドキュメント(0,0)でエラー-が発生しましたが表示される)
 
 * お問い合わせ先につて
   - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
@@ -194,13 +194,13 @@
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-### ◆`System.IO.FileNotFoundException`が表示される
+### ◆System.IO.FileNotFoundException が表示される
 * **HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 
-### ◆`XML ドキュメント（0,0）でエラーが発生しました。`が表示される
+### ◆XMLドキュメント(0,0)でエラーが発生しました が表示される
 ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
 * **前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。**<br>
   設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
