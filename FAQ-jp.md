@@ -30,6 +30,18 @@
   - [ACT本体のDPS等が計測できない](#◆ACT本体のDPS等が計測できない)
   - [OverlayのDPS等が計測できない](#◆OverlayのDPS等が計測できない)
   - [アップデータに赤い文字が表示される](#◆アップデータに赤い文字が表示される)
+  - [Hojoring以外のdllファイルが消えた](#◆Hojoring以外のdllファイルが消えた)
+  - [プレースホルダが表示されない](#◆プレースホルダが表示されない)
+  - [1Aを用いたテロップなどでPC名にIDが追加されれて通知される](#◆1Aを用いたテロップなどでPC名にIDが追加されれて通知される)
+  - [各種Hojoring関連のオーバーレイが画面に表示されない](#◆各種Hojoring関連のオーバーレイが画面に表示されない)
+  - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#◆Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
+  - [ACTがメモリを占有してしまう](#◆ACTがメモリを占有してしまう)
+  - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#◆HojoringタブのHelpタブを見るとエラーが大量に出力されている)
+  - [`System.IO.FileNotFoundException`が表示される](#◆`System.IO.FileNotFoundException`が表示される)
+  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#◆`XML-ドキュメント（0,0）でエラーが発生しました。`が表示される)
+
+* お問い合わせ先につて
+ -[お問い合わせ先はこちら](#◆お問い合わせ先はこちら)
 
 ## ～ Hojoring について ～
 
@@ -127,47 +139,40 @@ RainbowMageさんまたは、アドオン作成者に直接問い合わせて下
 ### ◆アップデータに赤い文字が表示される
 * **必要なファイルが欠けている可能性があります。**<br>
   手動でアップデートしましょう。<br>
-  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 * **Advanced Combat Tracker のプロセスが残っていた可能性があります。**<br>
   念のため手動でアップデートしましょう。<br>
-  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
+### ◆Hojoring以外のdllファイルが消えた
+**アップデータの仕様です。**<br>
+Hojoringのアップデータは同一ディレクトリ配下の全dllを削除してからアップデートする仕様です。<br>
+Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。<br>
+anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
-***
-* ***Question：*** Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
-* ***Answer：*** アップデータの仕様です。<br>
-  Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。<br>
-  anoyetta推奨環境の構築手順は、anoyettaの[ブログ](https://www.anoyetta.com)に掲載しています。
-
-***
-* ***Question：*** コンテンツ中に通知する音声がまれに途切れる。
-* ***Answer：*** 機能改修されています。最新版(v7.x.x以降)をご利用下さい。
-
-***
-* ***Question：*** プレースホルダが表示されない。他、一部機能が動作しない。
-* ***Answer：*** FFXIVのクライアントをDirectX11で起動して下さい。<br>
-  ランチャー起動＞CONFIG＞DirectX11モード＞ON<br>
-  ・old launcher<br>
+### ◆プレースホルダが表示されない
+**FFXIVのクライアントをDirectX11で起動して下さい。**<br>
+ランチャー起動＞CONFIG＞DirectX11モード＞ON<br>
+* old launcher<br>
   <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
-  ・new launcher<br>
+* new launcher<br>
   <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
 
-***
-* ***Question：*** 1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
-* ***Answer：*** 以下例を参考に修正して下さい。<br>
-  修正前：`1A:(?<victim>.+?) gains effect ～`<br>
-  修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
+### ◆1Aを用いたテロップなどでPC名にIDが追加されれて通知される
+**以下例を参考に修正して下さい。**<br>
+　修正前：`1A:(?<victim>.+?) gains effect ～`<br>
+　修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
 
-***
-* ***Question：*** 各種Hojoring関連のオーバーレイが画面に表示されない。
-* ***Answer：*** オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。<br>
-  ※座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
+### ◆各種Hojoring関連のオーバーレイが画面に表示されない
+**オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。**<br>
+座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
 
-***
-* ***Question：*** Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる。
-* ***Answer：*** 4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。<br>
-  以下手順で回避してください。
+### ◆Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる
+**4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。**<br>
+以下手順で回避してください。
   1. ACTを終了
   2. `Advanced Combat Tracker.exe`のプロパティを開く
   3. `互換性`→`高DPI設定の変更`→`高DPIスケール設定の上書き`→`高いDPIスケールの動作を上書きします。`をチェック
@@ -175,33 +180,41 @@ RainbowMageさんまたは、アドオン作成者に直接問い合わせて下
   5. ACTを起動
   6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
   7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック<br>
+
+  ※下図は、上記3と4の説明である。<br>
   ![HighDPI_Setting.png](./images/HighDPI_Setting.png)
 
-***
-* ***Question：*** Hojoring v7.4.8以降にアップデートすると、ACTがメモリを占有してしまう。<br>
-  HojoringタブのHelpタブを見るとエラーが大量に出力されている。<br>
-  `System.IO.FileNotFoundException`が表示される。
-* ***Answer：*** HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。<br>
-  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+### ◆ACTがメモリを占有してしまう
+**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-***
-* ***Question：*** ACTを立ち上げたときに、次のようなエラーが表示され正常に起動できない。<br>
-`XML ドキュメント（0,0）でエラーが発生しました。`<br>
+### ◆HojoringタブのHelpタブを見るとエラーが大量に出力されている
+**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+
+### ◆`System.IO.FileNotFoundException`が表示される
+**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+
+
+### ◆`XML ドキュメント（0,0）でエラーが発生しました。`が表示される
 ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
-* ***Answer：*** 前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
-  設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。
+**前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。**<br>
+設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 ```
-　　上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。<br>
-　　バックアップがなければ、該当ファイルを削除して再度設定をしてください。<br>
+上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。<br>
+バックアップがなければ、該当ファイルを削除して再度設定をしてください。<br>
 
-　　尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
-　　自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
+尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
+自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
 
-***
-* ***Question：*** 問い合わせ先はどこですか？
-* ***Answer：*** 以下のいずれかから連絡して下さい。<br>
+## ～ お問い合わせ先 ～
+### ◆お問い合わせ先はこちら
   問い合わせの際には、サポート情報ファイルを添えて下さい。<br>
   ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。
   - [推奨]GitHub(issue)：[New issue](https://github.com/anoyetta/ACT.Hojoring/issues/new)から報告して下さい。<br>
