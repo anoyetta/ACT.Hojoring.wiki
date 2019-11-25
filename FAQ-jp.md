@@ -46,8 +46,8 @@
 ## ～ Hojoring について ～
 
 ### ◆セットアップ手順はありますか？
-**Hojoringの[Wiki](./Home)に案内があります。**<br>
-anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
+* **Hojoringの[Wiki](./Home)に案内があります。**<br>
+  anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
 ### ◆Final Fantasy XIV に対する Hojoring の対応範囲は？
 * **リージョン：日本/北米/欧州**<br>
@@ -75,10 +75,10 @@ anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載して�
   例）`C:\Users\Hojoring\AppData\Roaming\Advanced Combat Tracker`
 
 ### ◆Hojoringの設定ファイルを一括でバックアップする機能はありますか？
-**プラグインの中に組み込まれています。**<br>
-HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。<br>
-※モブリストやTTSDictionary、PCOrderは含まれないので注意して下さい。<br>
-　ただし、ACTの設定ファイルは一緒に取得できます。
+* **プラグインの中に組み込まれています。**<br>
+  HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。<br>
+  ※モブリストやTTSDictionary、PCOrderは含まれないので注意して下さい。<br>
+  　ただし、ACTの設定ファイルは一緒に取得できます。
 
   ![Advanced_Combat_Tracker_support_info.png](./images/Advanced_Combat_Tracker_support_info.png)
 
@@ -118,23 +118,23 @@ HojoringタブのHelpタブにある[サポート情報を取得する]から取
 ## ～ トラブルシューティング ～
 
 ### ◆FFXIVのアップデート後、ACTやHojoringが動作しなくなった
-**FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
-ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
-(インパクトにもよりますが、数日程度かかる場合があります。)
+* **FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
+  ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
+  (インパクトにもよりますが、数日程度かかる場合があります。)
 
 ### ◆ACT本体のDPS等が計測できない
-**基本的にセットアップミスが疑わしいです。**<br>
-[セットアップ手順はありますか？](#セットアップ手順はありますか？)を参照して下さい。
+* **基本的にセットアップミスが疑わしいです。**<br>
+  [セットアップ手順はありますか？](#セットアップ手順はありますか？)を参照して下さい。
 
-それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
-[FFXIV_ACT_Plugin](FFXIV_ACT_Plugin)を参照して、ravahnさんに直接問い合わせて下さい。
+  それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+  [FFXIV_ACT_Plugin](FFXIV_ACT_Plugin)を参照して、ravahnさんに直接問い合わせて下さい。
 
 ### ◆OverlayのDPS等が計測できない
-**基本的にセットアップミスが疑わしいです。**<br>
-[OverlayPlugin]()のGitHubを参照して下さい。
+* **基本的にセットアップミスが疑わしいです。**<br>
+  [OverlayPlugin]()のGitHubを参照して下さい。
 
-それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
-RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
+  それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+  RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
 
 ### ◆アップデータに赤い文字が表示される
 * **必要なファイルが欠けている可能性があります。**<br>
@@ -148,79 +148,83 @@ RainbowMageさんまたは、アドオン作成者に直接問い合わせて下
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ### ◆Hojoring以外のdllファイルが消えた
-**アップデータの仕様です。**<br>
-Hojoringのアップデータは同一ディレクトリ配下の全dllを削除してからアップデートする仕様です。<br>
-Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。<br>
-anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
+* **アップデータの仕様です。**<br>
+  Hojoringのアップデータは同一ディレクトリ配下の全dllを削除してからアップデートする仕様です。<br>
+  Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。<br>
+  anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
 ### ◆プレースホルダが表示されない
-**FFXIVのクライアントをDirectX11で起動して下さい。**<br>
-ランチャー起動＞CONFIG＞DirectX11モード＞ON<br>
-* old launcher<br>
-  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
-* new launcher<br>
-  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
+* **FFXIVのクライアントをDirectX11で起動して下さい。**<br>
+  ランチャー起動＞CONFIG＞DirectX11モード＞ON<br>
+  - old launcher<br>
+    <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
+  - new launcher<br>
+    <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
 
 ### ◆1Aを用いたテロップなどでPC名にIDが追加されれて通知される
-**以下例を参考に修正して下さい。**<br>
-　修正前：`1A:(?<victim>.+?) gains effect ～`<br>
-　修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
+* **以下例を参考に修正して下さい。**<br>
+  　修正前：`1A:(?<victim>.+?) gains effect ～`<br>
+  　修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
 
 ### ◆各種Hojoring関連のオーバーレイが画面に表示されない
-**オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。**<br>
-座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
+* **オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。**<br>
+  座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
 
 ### ◆Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる
-**4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。**<br>
-以下手順で回避してください。
-  1. ACTを終了
-  2. `Advanced Combat Tracker.exe`のプロパティを開く
-  3. `互換性`→`高DPI設定の変更`→`高DPIスケール設定の上書き`→`高いDPIスケールの動作を上書きします。`をチェック
-  4. `拡大縮小の実行元：`を`アプリケーション`に指定し、OKを2回クリック
-  5. ACTを起動
-  6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
-  7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック<br>
+* **4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。**<br>
+  以下手順で回避してください。
+    1. ACTを終了
+    2. `Advanced Combat Tracker.exe`のプロパティを開く
+    3. `互換性`→`高DPI設定の変更`→`高DPIスケール設定の上書き`→`高いDPIスケールの動作を上書きします。`をチェック
+    4. `拡大縮小の実行元：`を`アプリケーション`に指定し、OKを2回クリック
+    5. ACTを起動
+    6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
+    7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック<br>
 
   ※下図は、上記3と4の説明である。<br>
   ![HighDPI_Setting.png](./images/HighDPI_Setting.png)
 
 ### ◆ACTがメモリを占有してしまう
-**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
-手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
-※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+* **HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ### ◆HojoringタブのHelpタブを見るとエラーが大量に出力されている
-**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
-手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
-※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+* **HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ### ◆`System.IO.FileNotFoundException`が表示される
-**HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
-手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
-※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+* **HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 
 ### ◆`XML ドキュメント（0,0）でエラーが発生しました。`が表示される
 ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
-**前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。**<br>
-設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-```
-上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。<br>
-バックアップがなければ、該当ファイルを削除して再度設定をしてください。<br>
+* **前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。**<br>
+  設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
+  ```xml
+  <?xml version="1.0" encoding="utf-8"?>
+  ```
+  上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。<br>
+  バックアップがなければ、該当ファイルを削除して再度設定をしてください。<br>
 
-尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
-自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
+  尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
+  自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
 
 ## ～ お問い合わせ先 ～
 ### ◆お問い合わせ先はこちら
-  問い合わせの際には、サポート情報ファイルを添えて下さい。<br>
-  ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。
+* **問い合わせの際には、サポート情報ファイルを添えて下さい。**<br>
+  ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。<br>
+
   - [推奨]GitHub(issue)：[New issue](https://github.com/anoyetta/ACT.Hojoring/issues/new)から報告して下さい。<br>
-    ※[issue](https://github.com/anoyetta/ACT.Hojoring/issues)に既存の課題・現在の状況を確認できるため、なるべく重複は避けて下さい。
+    ※[issue](https://github.com/anoyetta/ACT.Hojoring/issues)に既存の課題や現在の状況を確認できるため、なるべく重複は避けて下さい。
+
   - [推奨]Discord：[Hojoring Forum](https://discord.gg/n6Mut3F)に参加して[#help](https://discordapp.com/channels/347997949109731328/419239235095363584)に報告して下さい。<br>
     AnoyettaやMentor他、有識者が解決に向けて助言します。<br>
     Discordで報告する際は[#rule](https://discordapp.com/channels/347997949109731328/461044388601266177/461333907866910720)または[#rule-en](https://discordapp.com/channels/347997949109731328/497675389456482304/497675545413287936)を参考にしていただけると助かります。
+
   - mail：[anoyetta(at)gmail.com](mailto://anoyetta@gmail.com)
+
   - twitter：[@anoyetta](https://twitter.com/anoyetta)
