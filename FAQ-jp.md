@@ -181,7 +181,7 @@
     6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
     7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック<br>
 
-  ※下図は、上記3と4の説明である。<br>
+  ※下図は、上記iiiとivの説明である。<br>
   ![HighDPI_Setting.png](./images/HighDPI_Setting.png)
 
 ### ◆ACTがメモリを占有してしまう
