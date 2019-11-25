@@ -194,16 +194,15 @@
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-### ◆System.IO.FileNotFoundException
-* **HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。**<br>
+### ◆PluginInitErrorが表示される
+* **System.IO.FileNotFoundException**<br>
+  HojoringフォルダにあるBinフォルダおよび\*.dllを全て削除して最新版で上書きをして下さい。<br>
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-
-### ◆XMLドキュメント(0,0)でエラーが発生しました
-![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
-* **前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。**<br>
-  設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
+* **XML ドキュメント（0,0）でエラーが発生しました**<br>
+  前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
+  設定ファイル(\*.xml、\*.config、\*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
   ```
@@ -213,7 +212,10 @@
   尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
   自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
 
+  ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
+
 ## ～ お問い合わせ先 ～
+
 ### ◆お問い合わせ先はこちら
 * **問い合わせの際には、サポート情報ファイルを添えて下さい。**<br>
   ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。<br>
