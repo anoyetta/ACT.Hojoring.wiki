@@ -16,17 +16,17 @@
 ## ～ もくじ ～
 
 * Hojoring について
-  - [セットアップ手順はありますか？](#セットアップ手順はありますか？)
-  - [Final Fantasy XIV に対する Hojoring の対応範囲は？](#Final-Fantasy-XIV-に対する-Hojoring-の対応範囲は？)
-  - [Hojoringの設定ファイルはどこにありますか？](#Hojoringの設定ファイルはどこにありますか？)
-  - [Hojoringの設定ファイルを一括でバックアップする機能はありますか？](#Hojoringの設定ファイルを一括でバックアップする機能はありますか？)
+  - [セットアップ手順はありますか](#セットアップ手順はありますか)
+  - [Final Fantasy XIV に対する Hojoring の対応範囲は](#Final-Fantasy-XIV-に対する-Hojoring-の対応範囲は)
+  - [Hojoringの設定ファイルはどこにありますか](#Hojoringの設定ファイルはどこにありますか)
+  - [Hojoringの設定ファイルを一括でバックアップする機能はありますか](#Hojoringの設定ファイルを一括でバックアップする機能はありますか)
 
 * 関連プラグインについて
   - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
   - [OverlayPlugin](#OverlayPlugin)
 
 * トラブルシューティング
-  - [FFXIVのアップデート後、ACTやHojoringが動作しなくなった](#FFXIVのアップデート後、ACTやHojoringが動作しなくなった)
+  - [FFXIVのアップデートが入ってACTやHojoringが動作しなくなった](#FFXIVのアップデートが入ってACTやHojoringが動作しなくなった)
   - [ACT本体のDPS等が計測できない](#ACT本体のDPS等が計測できない)
   - [OverlayのDPS等が計測できない](#OverlayのDPS等が計測できない)
   - [アップデータに赤い文字が表示される](#アップデータに赤い文字が表示される)
@@ -37,8 +37,8 @@
   - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
   - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
   - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
-  - [`System.IO.FileNotFoundException`が表示される](#`System.IO.FileNotFoundException`が表示される)
-  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#`XML-ドキュメント（0,0）でエラーが発生しました。`が表示される)
+  - [`System.IO.FileNotFoundException`が表示される](#System.IO.FileNotFoundExceptionが表示される)
+  - [`XML ドキュメント（0,0）でエラーが発生しました。`が表示される](#XML-ドキュメント（0,0）でエラーが発生しました。が表示される)
 
 * お問い合わせ先につて
   - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
@@ -117,7 +117,7 @@
 
 ## ～ トラブルシューティング ～
 
-### ◆FFXIVのアップデート後、ACTやHojoringが動作しなくなった
+### ◆FFXIVのアップデートが入ってACTやHojoringが動作しなくなった
 * **FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
   ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
   (インパクトにもよりますが、数日程度かかる場合があります。)
