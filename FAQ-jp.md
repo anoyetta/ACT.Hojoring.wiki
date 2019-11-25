@@ -37,8 +37,8 @@
   - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
   - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
   - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
-  - [System.IO.FileNotFoundException](#System.IO.FileNotFoundException)
-  - [XMLドキュメント(0,0)でエラーが発生しました](#XMLドキュメント(0,0)でエラーが発生しました)
+  - [System.IO.FileNotFoundException](#System)
+  - [XMLドキュメント(0,0)でエラーが発生しました](#XMLドキュメント)
 
 * お問い合わせ先につて
   - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
