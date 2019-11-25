@@ -1,0 +1,215 @@
+<!-- リンクの定義 -->
+[ブログ]: https://www.anoyetta.com
+[Hojoring]: https://github.com/anoyetta/ACT.Hojoring
+[Discord]: https://discord.gg/n6Mut3F
+[OverlayPlugin]: https://github.com/RainbowMage/OverlayPlugin
+[Kagerou]: https://github.com/hibiyasleep/kagerou
+[Ikegami]: https://github.com/hibiyasleep/ikegami
+[Kagami]: https://github.com/anoyetta-academy/kagami
+<!-- 本編 -->
+# ***Hojoring FAQ***
+
+## ～ 始めに ～
+補助輪(Hojoring)に関するFAQです。<br>
+こちらに解決手段がないか確認して、無ければ各種問い合わせ手段を用いて連絡して下さい。
+
+## ～ もくじ ～
+
+* Hojoring について
+  - [セットアップ手順はありますか？](#セットアップ手順はありますか？)
+  - [Final Fantasy XIV に対する Hojoring の対応範囲は？](#Final-Fantasy-XIV-に対する-Hojoring-の対応範囲は？)
+  - [Hojoringの設定ファイルはどこにありますか？](#Hojoringの設定ファイルはどこにありますか？)
+  - [Hojoringの設定ファイルを一括でバックアップする機能はありますか？](#Hojoringの設定ファイルを一括でバックアップする機能はありますか？)
+
+* 関連プラグインについて
+  - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
+  - [OverlayPlugin](#OverlayPlugin)
+
+* トラブルシューティング
+  - [FFXIVのアップデート後、ACTやHojoringが動作しなくなった](#FFXIVのアップデート後、ACTやHojoringが動作しなくなった)
+  - [ACT本体のDPS等が計測できない](#ACT本体のDPS等が計測できない)
+  - [OverlayのDPS等が計測できない](#OverlayのDPS等が計測できない)
+
+## ～ Hojoring について ～
+
+### セットアップ手順はありますか？
+**Hojoringの[Wiki](./Home)に案内があります。**<br>
+anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
+
+### Final Fantasy XIV に対する Hojoring の対応範囲は？
+* **リージョン：日本/北米/欧州**<br>
+  anoyettaが管理する[Hojoring]を利用する事ができます。
+
+* **リージョン：中国/韓国**<br>
+  anoyettaは中国・韓国リージョンに接続できず十分なデバッグを試行できないため、サポート対象外となっております。<br>
+  中国・韓国リージョンに対応したHojoringがあれば、そちらを使ってください。
+
+### Hojoringの設定ファイルはどこにありますか？
+* **基本設定**<br>
+  `%appdata%\anoyetta\ACT`<br>
+  例）`C:\Users\Hojoring\AppData\Roaming\anoyetta`
+
+* **モブリストやTTSDictionary、PCOrder**<br>
+  `Hojoring\resources`<br>
+  例） `D:\app\ACTv3\Plugin\Hojoring\resources`
+
+* **Timeline関係**<br>
+  `Hojoring\resources\timeline`<br>
+  例） `D:\app\ACTv3\Plugin\Hojoring\resources\timeline`
+
+* **番外編：ACTの設定ファイル**<br>
+  `%appdata%\Advanced Combat Tracker`<br>
+  例）`C:\Users\Hojoring\AppData\Roaming\Advanced Combat Tracker`
+
+### Hojoringの設定ファイルを一括でバックアップする機能はありますか？
+**プラグインの中に組み込まれています。**<br>
+HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。<br>
+※モブリストやTTSDictionary、PCOrderは含まれないので注意して下さい。<br>
+　ただし、ACTの設定ファイルは一緒に取得できます。
+
+  ![Advanced_Combat_Tracker_support_info.png](./images/Advanced_Combat_Tracker_support_info.png)
+
+## ～ 関連プラグインについて ～
+
+### FFXIV_ACT_Plugin
+* **非常に重要なプラグイン**<br>
+  開発者はravahnさん。<br>
+  非常にコンスタンスにアップデートをしてくれています。<br>
+  FFXIVとACTを連携するために必要で、各種プラグインはこの二つ無くして動作しないと言って過言ではない。<br>
+  Hojoringも例に漏れず、このプラグインが動かないと基本的に正しく動作しません。
+
+  詳しくは、FFXIV_ACT_PluginのFAQまたは、Discordにて直接問い合わせて下さい。
+  - [GitHub](https://github.com/ravahn/FFXIV_ACT_Plugin)
+  - [FFXIV_ACT_Plugin の FAQ](https://gist.github.com/ngld/e2217563bbbe1750c0917217f136687d)
+  - [Discord](https://discord.gg/ahFKcmx)
+
+### OverlayPlugin
+* **[OverlayPlugin]**<br>
+  開発者はRainbowMageさん。<br>
+  Overlayを表示するために必要なプラグインの一つ。<br>
+  主にDPS値を計るために使われる事が多い。
+
+* **代表的なアドオン**<br>
+  - [Kagerou]<br>
+    開発者はHibiyasleepさん。<br>
+    DPS計測結果表示をします。
+
+  - [Ikegami]<br>
+    開発者はHibiyasleepさん。<br>
+    横方向にメンバーを並べる方式でDPS計測結果表示します。
+
+  - [Kagami]<br>
+    発案者はramさんで開発者はanoyetta。<br>
+    スキル回しを見やすく表示します。
+
+## ～ トラブルシューティング ～
+
+### FFXIVのアップデート後、ACTやHojoringが動作しなくなった
+**FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
+ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
+(インパクトにもよりますが、数日程度かかる場合があります。)
+
+### ACT本体のDPS等が計測できない
+**基本的にセットアップミスが疑わしいです。**<br>
+[セットアップ手順はありますか？](#セットアップ手順はありますか？)を参照して下さい。
+
+それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+[FFXIV_ACT_Plugin](FFXIV_ACT_Plugin)を参照して、ravahnさんに直接問い合わせて下さい。
+
+### OverlayのDPS等が計測できない
+**基本的にセットアップミスが疑わしいです。**<br>
+[OverlayPlugin]()のGitHubを参照して下さい。
+
+それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
+
+
+***
+* ***Question：*** KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
+* ***Answer：*** 開発者であるHibiyasleepにコンタクトをとって下さい。<br>
+  Hibiyasleepの[HP](https://hibiya.moe/)はこちら。
+
+***
+* ***Question：*** Hojoringのアップデータでアップデートすると以下のような画像が表示され、アップデートできない。
+  <img widht="500" alt="hojoring-update" src="./images/HojoringUpdaterError.png">
+* ***Answer：*** 必要なファイルが欠けています。<br>
+  手動でアップデートしましょう。<br>
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
+
+***
+* ***Question：*** Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
+* ***Answer：*** アップデータの仕様です。<br>
+  Hojoringは専用ディレクトリで管理し、Hojoring以外のdllはディレクトリを分けて配置して下さい。<br>
+  anoyetta推奨環境の構築手順は、anoyettaの[ブログ](https://www.anoyetta.com)に掲載しています。
+
+***
+* ***Question：*** コンテンツ中に通知する音声がまれに途切れる。
+* ***Answer：*** 機能改修されています。最新版(v7.x.x以降)をご利用下さい。
+
+***
+* ***Question：*** プレースホルダが表示されない。他、一部機能が動作しない。
+* ***Answer：*** FFXIVのクライアントをDirectX11で起動して下さい。<br>
+  ランチャー起動＞CONFIG＞DirectX11モード＞ON<br>
+  ・old launcher<br>
+  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config.png">
+  ・new launcher<br>
+  <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
+
+***
+* ***Question：*** 1Aを用いたテロップなどでPC名にIDが追加されれて通知される。
+* ***Answer：*** 以下例を参考に修正して下さい。<br>
+  修正前：`1A:(?<victim>.+?) gains effect ～`<br>
+  修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
+
+***
+* ***Question：*** 各種Hojoring関連のオーバーレイが画面に表示されない。
+* ***Answer：*** オーバーレイの表示が有効になっているか、正しい座標が設定されているか確認して下さい。<br>
+  ※座標が不明な場合`x:100,y:100`に設定し、モニタの左上辺りを探して下さい。
+
+***
+* ***Question：*** Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる。
+* ***Answer：*** 4K等の高解像度ディスプレイ環境下で、高DPIを有効にしている場合に起こります。<br>
+  以下手順で回避してください。
+  1. ACTを終了
+  2. `Advanced Combat Tracker.exe`のプロパティを開く
+  3. `互換性`→`高DPI設定の変更`→`高DPIスケール設定の上書き`→`高いDPIスケールの動作を上書きします。`をチェック
+  4. `拡大縮小の実行元：`を`アプリケーション`に指定し、OKを2回クリック
+  5. ACTを起動
+  6. `Option`→`Color and Font Settings`→`Main User Interface`→`Change Font`をクリック
+  7. お好きなフォント(初期値でも良い)とフォントサイズに調整し、OKをクリック<br>
+  ![HighDPI_Setting.png](./images/HighDPI_Setting.png)
+
+***
+* ***Question：*** Hojoring v7.4.8以降にアップデートすると、ACTがメモリを占有してしまう。<br>
+  HojoringタブのHelpタブを見るとエラーが大量に出力されている。<br>
+  `System.IO.FileNotFoundException`が表示される。
+* ***Answer：*** HojoringフォルダにあるBinフォルダおよび*.dllを全て削除して最新版で上書きをして下さい。<br>
+  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+
+***
+* ***Question：*** ACTを立ち上げたときに、次のようなエラーが表示され正常に起動できない。<br>
+`XML ドキュメント（0,0）でエラーが発生しました。`<br>
+![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
+* ***Answer：*** 前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
+  設定ファイル(*.xml、*.config、*.cshtml)をテキストエディタで開き、1行目を確認してください。
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+```
+　　上記文言で始まっていない場合、ファイルが破損しているためバックアップがあればそちらから復元してみてください。<br>
+　　バックアップがなければ、該当ファイルを削除して再度設定をしてください。<br>
+
+　　尚、一部ファイルはHojoringが自動でバックアップを取得しているため、そちらから復元できるかもしれません。<br>
+　　自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
+
+***
+* ***Question：*** 問い合わせ先はどこですか？
+* ***Answer：*** 以下のいずれかから連絡して下さい。<br>
+  問い合わせの際には、サポート情報ファイルを添えて下さい。<br>
+  ※サポート情報ファイルの取得方法は[README](https://github.com/anoyetta/ACT.Hojoring/blob/master/README.md)を参照して下さい。
+  - [推奨]GitHub(issue)：[New issue](https://github.com/anoyetta/ACT.Hojoring/issues/new)から報告して下さい。<br>
+    ※[issue](https://github.com/anoyetta/ACT.Hojoring/issues)に既存の課題・現在の状況を確認できるため、なるべく重複は避けて下さい。
+  - [推奨]Discord：[Hojoring Forum](https://discord.gg/n6Mut3F)に参加して[#help](https://discordapp.com/channels/347997949109731328/419239235095363584)に報告して下さい。<br>
+    AnoyettaやMentor他、有識者が解決に向けて助言します。<br>
+    Discordで報告する際は[#rule](https://discordapp.com/channels/347997949109731328/461044388601266177/461333907866910720)または[#rule-en](https://discordapp.com/channels/347997949109731328/497675389456482304/497675545413287936)を参考にしていただけると助かります。
+  - mail：[anoyetta(at)gmail.com](mailto://anoyetta@gmail.com)
+  - twitter：[@anoyetta](https://twitter.com/anoyetta)
