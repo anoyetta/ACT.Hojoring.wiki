@@ -29,6 +29,7 @@
   - [FFXIVのアップデート後、ACTやHojoringが動作しなくなった](#◆FFXIVのアップデート後、ACTやHojoringが動作しなくなった)
   - [ACT本体のDPS等が計測できない](#◆ACT本体のDPS等が計測できない)
   - [OverlayのDPS等が計測できない](#◆OverlayのDPS等が計測できない)
+  - [アップデータに赤い文字が表示される](#◆アップデータに赤い文字が表示される)
 
 ## ～ Hojoring について ～
 
@@ -36,7 +37,7 @@
 **Hojoringの[Wiki](./Home)に案内があります。**<br>
 anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
-### Final Fantasy XIV に対する Hojoring の対応範囲は？
+### ◆Final Fantasy XIV に対する Hojoring の対応範囲は？
 * **リージョン：日本/北米/欧州**<br>
   anoyettaが管理する[Hojoring]を利用する事ができます。
 
@@ -123,18 +124,15 @@ ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下
 それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
 RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
 
-
-***
-* ***Question：*** KagerouまたはIkegamiの動作が怪しい、DPS等が計測できない。
-* ***Answer：*** 開発者であるHibiyasleepにコンタクトをとって下さい。<br>
-  Hibiyasleepの[HP](https://hibiya.moe/)はこちら。
-
-***
-* ***Question：*** Hojoringのアップデータでアップデートすると以下のような画像が表示され、アップデートできない。
-  <img widht="500" alt="hojoring-update" src="./images/HojoringUpdaterError.png">
-* ***Answer：*** 必要なファイルが欠けています。<br>
+### ◆アップデータに赤い文字が表示される
+* **必要なファイルが欠けている可能性があります。**<br>
   手動でアップデートしましょう。<br>
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
+
+* **Advanced Combat Tracker のプロセスが残っていた可能性があります。**<br>
+  念のため手動でアップデートしましょう。<br>
+  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。
+
 
 ***
 * ***Question：*** Hojoringをアップデータでアップデートしたら、Hojoring以外のdllファイルが消えた。
