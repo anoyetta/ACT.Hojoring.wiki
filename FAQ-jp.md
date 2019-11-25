@@ -32,96 +32,96 @@
 
 ## ～ Hojoring について ～
 
-### セットアップ手順はありますか？
-**Hojoringの[Wiki](./Home)に案内があります。**<br>
-anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
++ ### セットアップ手順はありますか？
+  **Hojoringの[Wiki](./Home)に案内があります。**<br>
+  anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
-### Final Fantasy XIV に対する Hojoring の対応範囲は？
-* **リージョン：日本/北米/欧州**<br>
-  anoyettaが管理する[Hojoring]を利用する事ができます。
++ ### Final Fantasy XIV に対する Hojoring の対応範囲は？
+  * **リージョン：日本/北米/欧州**<br>
+    anoyettaが管理する[Hojoring]を利用する事ができます。
 
-* **リージョン：中国/韓国**<br>
-  anoyettaは中国・韓国リージョンに接続できず十分なデバッグを試行できないため、サポート対象外となっております。<br>
-  中国・韓国リージョンに対応したHojoringがあれば、そちらを使ってください。
+  * **リージョン：中国/韓国**<br>
+    anoyettaは中国・韓国リージョンに接続できず十分なデバッグを試行できないため、サポート対象外となっております。<br>
+    中国・韓国リージョンに対応したHojoringがあれば、そちらを使ってください。
 
-### Hojoringの設定ファイルはどこにありますか？
-* **基本設定**<br>
-  `%appdata%\anoyetta\ACT`<br>
-  例）`C:\Users\Hojoring\AppData\Roaming\anoyetta`
++ ### Hojoringの設定ファイルはどこにありますか？
+  * **基本設定**<br>
+    `%appdata%\anoyetta\ACT`<br>
+    例）`C:\Users\Hojoring\AppData\Roaming\anoyetta`
 
-* **モブリストやTTSDictionary、PCOrder**<br>
-  `Hojoring\resources`<br>
-  例） `D:\app\ACTv3\Plugin\Hojoring\resources`
+  * **モブリストやTTSDictionary、PCOrder**<br>
+    `Hojoring\resources`<br>
+    例） `D:\app\ACTv3\Plugin\Hojoring\resources`
 
-* **Timeline関係**<br>
-  `Hojoring\resources\timeline`<br>
-  例） `D:\app\ACTv3\Plugin\Hojoring\resources\timeline`
+  * **Timeline関係**<br>
+    `Hojoring\resources\timeline`<br>
+    例） `D:\app\ACTv3\Plugin\Hojoring\resources\timeline`
 
-* **番外編：ACTの設定ファイル**<br>
-  `%appdata%\Advanced Combat Tracker`<br>
-  例）`C:\Users\Hojoring\AppData\Roaming\Advanced Combat Tracker`
+  * **番外編：ACTの設定ファイル**<br>
+    `%appdata%\Advanced Combat Tracker`<br>
+    例）`C:\Users\Hojoring\AppData\Roaming\Advanced Combat Tracker`
 
-### Hojoringの設定ファイルを一括でバックアップする機能はありますか？
-**プラグインの中に組み込まれています。**<br>
-HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。<br>
-※モブリストやTTSDictionary、PCOrderは含まれないので注意して下さい。<br>
-　ただし、ACTの設定ファイルは一緒に取得できます。
++ ### Hojoringの設定ファイルを一括でバックアップする機能はありますか？
+  **プラグインの中に組み込まれています。**<br>
+  HojoringタブのHelpタブにある[サポート情報を取得する]から取得してください。<br>
+  ※モブリストやTTSDictionary、PCOrderは含まれないので注意して下さい。<br>
+  　ただし、ACTの設定ファイルは一緒に取得できます。
 
   ![Advanced_Combat_Tracker_support_info.png](./images/Advanced_Combat_Tracker_support_info.png)
 
 ## ～ 関連プラグインについて ～
 
-### FFXIV_ACT_Plugin
-* **非常に重要なプラグイン**<br>
-  開発者はravahnさん。<br>
-  非常にコンスタンスにアップデートをしてくれています。<br>
-  FFXIVとACTを連携するために必要で、各種プラグインはこの二つ無くして動作しないと言って過言ではない。<br>
-  Hojoringも例に漏れず、このプラグインが動かないと基本的に正しく動作しません。
++  ### FFXIV_ACT_Plugin
+  * **非常に重要なプラグイン**<br>
+    開発者はravahnさん。<br>
+    非常にコンスタンスにアップデートをしてくれています。<br>
+    FFXIVとACTを連携するために必要で、各種プラグインはこの二つ無くして動作しないと言って過言ではない。<br>
+    Hojoringも例に漏れず、このプラグインが動かないと基本的に正しく動作しません。
 
-  詳しくは、FFXIV_ACT_PluginのFAQまたは、Discordにて直接問い合わせて下さい。
-  - [GitHub](https://github.com/ravahn/FFXIV_ACT_Plugin)
-  - [FFXIV_ACT_Plugin の FAQ](https://gist.github.com/ngld/e2217563bbbe1750c0917217f136687d)
-  - [Discord](https://discord.gg/ahFKcmx)
+    詳しくは、FFXIV_ACT_PluginのFAQまたは、Discordにて直接問い合わせて下さい。
+    - [GitHub](https://github.com/ravahn/FFXIV_ACT_Plugin)
+    - [FFXIV_ACT_Plugin の FAQ](https://gist.github.com/ngld/e2217563bbbe1750c0917217f136687d)
+    - [Discord](https://discord.gg/ahFKcmx)
 
-### OverlayPlugin
-* **[OverlayPlugin]**<br>
-  開発者はRainbowMageさん。<br>
-  Overlayを表示するために必要なプラグインの一つ。<br>
-  主にDPS値を計るために使われる事が多い。
++ ### OverlayPlugin
+  * **[OverlayPlugin]**<br>
+    開発者はRainbowMageさん。<br>
+    Overlayを表示するために必要なプラグインの一つ。<br>
+    主にDPS値を計るために使われる事が多い。
 
-* **代表的なアドオン**<br>
-  - [Kagerou]<br>
-    開発者はHibiyasleepさん。<br>
-    DPS計測結果表示をします。
+  * **代表的なアドオン**<br>
+    - [Kagerou]<br>
+      開発者はHibiyasleepさん。<br>
+      DPS計測結果表示をします。
 
-  - [Ikegami]<br>
-    開発者はHibiyasleepさん。<br>
-    横方向にメンバーを並べる方式でDPS計測結果表示します。
+    - [Ikegami]<br>
+      開発者はHibiyasleepさん。<br>
+      横方向にメンバーを並べる方式でDPS計測結果表示します。
 
-  - [Kagami]<br>
-    発案者はramさんで開発者はanoyetta。<br>
-    スキル回しを見やすく表示します。
+    - [Kagami]<br>
+      発案者はramさんで開発者はanoyetta。<br>
+      スキル回しを見やすく表示します。
 
 ## ～ トラブルシューティング ～
 
-### FFXIVのアップデート後、ACTやHojoringが動作しなくなった
-**FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
-ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
-(インパクトにもよりますが、数日程度かかる場合があります。)
++ ### FFXIVのアップデート後、ACTやHojoringが動作しなくなった
+  **FFXIV_ACT_Pluginが対応されれば、Hojoringは基本的にそのまま使えます。**<br>
+  ravahnの対応を現地時間(アメリカ合衆国)を考慮して待って下さい。<br>
+  (インパクトにもよりますが、数日程度かかる場合があります。)
 
-### ACT本体のDPS等が計測できない
-**基本的にセットアップミスが疑わしいです。**<br>
-[セットアップ手順はありますか？](#セットアップ手順はありますか？)を参照して下さい。
++ ### ACT本体のDPS等が計測できない
+  **基本的にセットアップミスが疑わしいです。**<br>
+  [セットアップ手順はありますか？](#セットアップ手順はありますか？)を参照して下さい。
 
-それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
-[FFXIV_ACT_Plugin](FFXIV_ACT_Plugin)を参照して、ravahnさんに直接問い合わせて下さい。
+  それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+  [FFXIV_ACT_Plugin](FFXIV_ACT_Plugin)を参照して、ravahnさんに直接問い合わせて下さい。
 
-### OverlayのDPS等が計測できない
-**基本的にセットアップミスが疑わしいです。**<br>
-[OverlayPlugin]()のGitHubを参照して下さい。
++ ### OverlayのDPS等が計測できない
+  **基本的にセットアップミスが疑わしいです。**<br>
+  [OverlayPlugin]()のGitHubを参照して下さい。
 
-それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
-RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
+  それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
+  RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
 
 
 ***
