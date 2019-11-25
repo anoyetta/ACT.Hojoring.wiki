@@ -32,12 +32,12 @@
   - [アップデータに赤い文字が表示される](#アップデータに赤い文字が表示される)
   - [Hojoring以外のdllファイルが消えた](#Hojoring以外のdllファイルが消えた)
   - [プレースホルダが表示されない](#プレースホルダが表示されない)
-  - [1Aを用いたテロップなどでPC名にIDが追加されれて通知される](#1Aを用いたテロップなどでPC名にIDが追加されれて通知される)
+  - [1Aを用いたテロップなどでPC名にIDが追加されて通知される](#1Aを用いたテロップなどでPC名にIDが追加されて通知される)
   - [各種Hojoring関連のオーバーレイが画面に表示されない](#各種Hojoring関連のオーバーレイが画面に表示されない)
   - [Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる](#Hojoringを導入したら一部ACTのUIが大きく表示され描画が崩れる)
   - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
   - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
-  - [PluginInitErrorが表示される](#PluginInitErrorが表示される)
+  - [Plugin init errorが表示される](#Plugin-init-errorが表示される)
 
 * お問い合わせ先につて
   - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
@@ -160,7 +160,7 @@
   - new launcher<br>
     <img widht="500" alt="Config" src="./images/FFXIVlauncher_Config_New.png">
 
-### ◆1Aを用いたテロップなどでPC名にIDが追加されれて通知される
+### ◆1Aを用いたテロップなどでPC名にIDが追加されて通知される
 * **以下例を参考に修正して下さい。**<br>
   　修正前：`1A:(?<victim>.+?) gains effect ～`<br>
   　修正後：`1A:<id8>:(?<victim>.+?) gains effect ～`
@@ -193,7 +193,7 @@
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-### ◆PluginInitErrorが表示される
+### ◆Plugin init errorが表示される
 * **System.IO.FileNotFoundException**<br>
   HojoringフォルダにあるBinフォルダおよび\*.dllを全て削除して最新版で上書きをして下さい。<br>
   手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
