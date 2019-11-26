@@ -18,5 +18,4 @@
 * [pre-release](https://github.com/anoyetta/ACT.Hojoring/releases)
 
 ## FAQ
-
-- [FAQ](./FAQ)
+* [FAQ](./FAQ-jp)
