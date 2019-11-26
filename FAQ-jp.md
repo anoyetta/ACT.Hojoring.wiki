@@ -168,7 +168,7 @@
   anoyetta推奨環境の構築手順は、anoyettaの[ブログ]に掲載しています。
 
 ### ◆正規表現とはなに
-* **文字列の集合を一つの文字列で表現する方法の一つです。** ~Wikipediaより引用~<br>
+* **文字列の集合を一つの文字列で表現する方法の一つです。** ～ Wikipediaより引用 ～<br>
   HojoringのWikiに正規表現について簡単な説明を[SpecialSpellTimer](./SpecialSpellTimer)に掲載しています。<br>
   Hojoringでのみ有効なプレースホルダについても同様に掲載しています。
 
