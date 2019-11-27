@@ -12,6 +12,7 @@
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
+* [anoyetta's SpecialSpellTimer](https://github.com/anoyetta/spespetime)
 
 ## Releases
 * **[Lastest release](https://github.com/anoyetta/ACT.Hojoring/releases/latest)**
