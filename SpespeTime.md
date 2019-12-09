@@ -13,7 +13,7 @@
 ## 使い方
 1. resources\timeline フォルダにタイムラインの定義ファイルを作る  
 作り方は下記を参考にしてください。
-    * [定義ファイルの書き方](https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.SpecialSpellTimer/ACT.SpecialSpellTimer.Core/resources/timeline/sample/Reference.cshtml)
+    * [定義ファイルの書き方](https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.SpecialSpellTimer/ACT.SpecialSpellTimer.Core/resources/timeline/sample/spepspetime_reference.md)
     * [次元の狭間オメガ零式：シグマ編3 のサンプル](https://github.com/anoyetta/ACT.Hojoring/blob/master/source/ACT.SpecialSpellTimer/ACT.SpecialSpellTimer.Core/resources/timeline/sample/raids_Sigmascape_V3.0_Savage.xml)
     * [その他サンプル置き場 (GitHub)](https://github.com/anoyetta/ACT.Hojoring/tree/develop/source/ACT.SpecialSpellTimer/ACT.SpecialSpellTimer.Core/resources/timeline/sample)
     * [その他サンプル置き場 (Google Drive)](https://drive.google.com/drive/folders/1ZW_unF1dKZk7A2HrUGkbm4aQwvzuEQcz?usp=sharing)
