@@ -691,7 +691,7 @@ bool, 任意項目, 既定値true
 
 ## Razorの構文
 Razor 構文を使用できる。詳細は下記のリファレンスを参照のこと。  
-[Razor の構文リファランス - MSDN](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/views/razor)  
+[Razor の構文リファレンス - MSDN](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/views/razor)  
 Razor のパーサには、定義ファイルのロード時点の情報をデータモデルとして渡している。データモデルの内容は下記のとおり。
 
 ```text
