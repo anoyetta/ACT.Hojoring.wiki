@@ -1,5 +1,5 @@
 # スペスペたいむの構文
-**rev33** &copy;anoyetta, 2018-2019
+**rev34** &copy;anoyetta, 2018-2019
 
 ## ファイル属性
 ### \<timeline\>
@@ -121,6 +121,8 @@ mm:ss形式, s形式 どちらで書いてもよい。
 string, 任意項目  
 オーバーレイに表示するアクティビティの表示テキスト。textを省略すると同期のみ、通知のみに使用されオーバーレイには表示されない。  
 \n で文字列中の改行を示す。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 #### sync
 string(RegEx), 任意項目  
@@ -149,6 +151,8 @@ string, 任意項目
 #### notice
 string, 任意項目  
 このアクティビティの時刻が到来したときに通知を行う。waveファイルを指定した場合はwaveを再生する。その他の文字列の場合はTTSとして発声する。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 #### notice-d
 enum, 任意項目, 既定値Both  
@@ -204,7 +208,9 @@ int, 任意項目, 既定値0
 
 #### text
 string, 任意項目  
-トリガはオーバーレイには表示されないがログには出力される。そのときに出力されるtext。syncの正規表現パターンによる置換を使用できる。\n で文字列中の改行を示す。
+トリガはオーバーレイには表示されないがログには出力される。そのときに出力されるtext。\n で文字列中の改行を示す。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 #### sync
 string(RegEx)  
@@ -234,7 +240,9 @@ string, 任意項目
 
 #### notice
 string, 任意項目  
-このトリガにマッチしたときに通知を行う。waveファイルを指定した場合はwaveを再生する。その他の文字列の場合はTTSとして発声する。syncの正規表現パターンによる置換を使用できる。
+このトリガにマッチしたときに通知を行う。waveファイルを指定した場合はwaveを再生する。その他の文字列の場合はTTSとして発声する。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 #### auto
 notice="auto" と指定すると通知メッセージを自動生成して通知する。  
@@ -283,7 +291,7 @@ ex. `"PUT http://localhost:1334/place/1"`
 ex. `"DELETE http://localhost:1334/place/1"`  
 上記URIをDELETEで呼び出す
 
-URIにはプレースホルダを使用できる。プレースホルダは実際の値に置換されURIエンコードされる。POST, PUTメソッドのときのペイロードは trigger タグの配下に \<json>\</json> タグで定義する。
+URIにはプレースホルダを使用できる。プレースホルダは実際の値に置換されURIエンコードされる。POST, PUTメソッドのときのペイロードは trigger タグの配下に `<json></json>` タグで定義する。
 
 コマンドの冒頭に `/wait [duration]` を付与すると duration 秒遅延させてコマンドを実行する。  
 ex. `exec="/wait 5.5 notepad.exe"`  
@@ -323,7 +331,7 @@ bool, 任意項目, 既定値false
 bool, 任意項目, 既定値true  
 このエレメントが有効か無効か。無効な場合はコメントと同じ扱いになる。
 
-### \<v-notice>
+### \<v-notice> Visual Notice
 ```xml
 <t name="to Phase1" sync="オオオオオ……この衝動、もはや止められん！">
   <v-notice text="おおおお！" />
@@ -338,6 +346,8 @@ string, 任意項目
 #### text
 string, 任意項目, 既定値{text}  
 通知オーバーレイに表示するテキスト。`{text}`を指定すると親トリガのtext属性を参照する。`{notice}`を指定するうと親トリガのnotice属性を参照する。\n で文字列中の改行を示す。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 #### duration
 int, 任意項目, 既定値3  
@@ -392,7 +402,7 @@ Styleのicon属性を上書きし、triggerのキャプチャーグループに�
 bool, 任意項目, 既定値true  
 このエレメントが有効か無効か。無効な場合はコメントと同じ扱いになる。
 
-### \<i-notice>
+### \<i-notice> Image Notice
 ```xml
 <t name="to Phase1" sync="オオオオオ……この衝動、もはや止められん！">
   <i-notice
@@ -441,7 +451,7 @@ int, 任意項目, 既定値-1
 bool, 任意項目, 既定値true  
 このエレメントが有効か無効か。無効な場合はコメントと同じ扱いになる。
 
-### \<p-sync>
+### \<p-sync> Position Sync
 ```xml
 <t text="楔がポップ！">
   <p-sync interval="30">
@@ -552,6 +562,8 @@ string, 必須項目
 #### value
 object, 任意項目, 既定値true  
 変数を判定する期待値。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
 ex. `<pre name="flag1" value="true">` の場合、下記の条件式と同等の動作となる
 ```csharp
@@ -568,6 +580,26 @@ if (flag1 == false)
   トリガを実行する
 }
 ```
+##### 変数による評価
+変数の値を期待値として使用できる。  
+
+変数の場合
+```csharp
+VAR['変数名']
+```
+```xml
+<!-- フラグAとフラグBが一致するか？ -->
+<pre name="flagA" value="VAR['flagB']" />
+```
+
+テーブルの場合
+```csharp
+TABLE['テーブル名'][インデックス]['フィールド名']
+```
+```xml
+<!-- hogeテーブルの1レコード目のジョブが学者か？ -->
+<pre name="TABLE['hoge'][0]['job']" value="SCH" />
+```
 
 #### count
 int?, 任意項目, 既定値null  
@@ -580,11 +612,13 @@ int?, 任意項目, 既定値null
 string, 必須項目  
 変数の名前
 
-#### value :
+#### value
 object, 任意項目, 既定値true  
 変数に格納する値。bool, int, double, string など任意の変数型を使用できる。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
 
-#### toggle :
+#### toggle
 bool, 任意項目, 既定値false  
 フラグに対してトグル操作を行う。`toggle="true"` のとき value は無視される。
 
@@ -602,11 +636,143 @@ value 属性と同時には使用できない。
 double, 任意項目, 既定値-1 (無限大)  
 変数の有効期限、秒数で指定する。`ttl="30"` とした場合、30秒経過後にはこの変数は false として扱われる。count 属性を使用した場合はTLLの概念は適用されない。
 
-#### 環境変数
-システムが自動的に更新する環境変数がある。setタグ によって任意にセットした変数と同様に preタグ の判定で参照できる。
-使用できる環境変数はタイムラインの設定の Variable タブで確認できる。
+### \<table>
+テーブル生成しデータを格納する。テーブルのフィールドにはキーを設定できる。レコードはキーによって昇順ソートされて格納される。
 
-### \<s>
+テーブルの操作は table タグの子要素としてJSONで記述する。JSON文字列は変数や正規表現による置換を使用できる。
+* sync 正規表現結果による置換 : 有効
+* 変数よる置換 : 有効
+
+**Insert**
+```json
+{
+  "method" : "Insert",
+  "table" : "TEST",
+  "cols" : [
+    {
+      "name" : "id",
+      "val" : "0002",
+      "key" : "true"
+    },
+    {
+      "name" : "job",
+      "val" : "SCH",
+    }
+  ]
+}
+```
+
+**Update**
+```json
+{
+  "method" : "Update",
+  "table" : "TEST",
+  "cols" : [
+    {
+      "name" : "id",
+      "val" : "0002",
+      "key" : "true"
+    },
+    {
+      "name" : "job",
+      "val" : "WHM",
+    }
+  ]
+}
+```
+
+**Delete**
+```json
+{
+  "method" : "Update",
+  "table" : "TEST",
+  "cols" : [
+    {
+      "name" : "id",
+      "val" : "0002",
+      "key" : "true"
+    },
+  ]
+}
+```
+
+#### method
+テーブルに対するメソッドを指定する。  
+Insert, Update, Delete  
+Insert と Update は実質的に同じ処理を行う。キーが重複するレコードが存在しなければ追加し、キーに該当するレコードが存在する場合はそのレコードを更新する。
+
+#### table
+テーブルの名前
+
+#### cols
+レコードとして格納するフィールドの配列  
+`name` : フィールド名  
+`val` : 格納する値  
+`key` : （任意）このフィールドをキーとするか？
+
+#### 実用例
+```xml
+<a time="10" text="テーブルセット1">
+  <expressions>
+    <table>
+    {
+      "method" : "Insert",
+      "table" : "TEST",
+      "cols" : [
+        {
+          "name" : "id",
+          "val" : "0002",
+          "key" : "true"
+        },
+        {
+          "name" : "job",
+          "val" : "SCH",
+        }
+      ]
+    }
+    </table>
+    <table>
+    {
+      "method" : "Insert",
+      "table" : "TEST",
+      "cols" : [
+        {
+          "name" : "id",
+          "val" : "0001",
+          "key" : "true"
+        },
+        {
+          "name" : "job",
+          "val" : "WHM",
+        }
+      ]
+    }
+    </table>
+  </expressions>
+</a>
+
+<a time="15" text="1行目が白魔道士です" notice-o="0">
+  <expressions>
+    <pre name="TABLE['TEST'][0]['job']" value="WHM" />
+  </expressions>
+  <v-notice
+    text="テーブル変数は TABLE['TEST'][0]['job'] です。"
+    duration="2"
+    duration-visible="false" />
+</a>
+
+<a time="18" text="2行目が学者です" notice-o="0">
+  <expressions>
+    <pre name="TABLE['TEST'][1]['job']" value="SCH" />
+  </expressions>
+  <v-notice
+    text="テーブル変数は TABLE['TEST'][1]['job'] です。"
+    duration="2"
+    duration-visible="false" />
+</a>
+```
+
+### \<s> Subroutine
 ```xml
 <s name="メインフェーズ">
   <a time="00:29" text="乾坤一擲" notice="次は、乾坤一擲。" />
@@ -810,6 +976,7 @@ string Model.Include(string file)
 
 ### 環境変数の操作
 #### 環境変数の参照
+##### Razor 構文での参照
 ```csharp
 model.Var["変数名"]
 ```
@@ -820,6 +987,15 @@ if (modeel.Var["TANK_ROLE"] == "MT")
 {
     // Do somthing...
 }
+```
+
+##### 各種タグでの参照
+```csharp
+VAR['TANK_ROLE']
+```
+
+```xml
+<a time="10" text="フルイドスイング" notice="VAR['TANK_ROLE']に痛い攻撃" />
 ```
 
 #### 環境変数の編集
@@ -835,7 +1011,9 @@ if (modeel.Var["TANK_ROLE"] == "MT")
 /// <param name="value">値</param>
 /// <param name="global">グローバルスコープか？</param>
 model.SetVar(string name, object value, bool global = false)
+```
 
+```csharp
 /// <summary>
 /// 一時変数をセットする
 /// </summary>
@@ -847,6 +1025,9 @@ model.SetTemp(string name, object value)
 ```
 
 ## 改訂履歴
+#### 2019-12-11 rev34
+* table タグの説明を追加した
+
 #### 2019-12-06 rev33
 * table タグを追加した
 * 変数値による置換の説明を追加した
@@ -859,7 +1040,7 @@ model.SetTemp(string name, object value)
 * v-notice, i-notice に表示を遅延させる delay 属性を追加した
 
 #### 2019-09-13 rev30
-* trigger からREST APIを呼び出せるようにした
+* trigger から REST API を呼び出せるようにした
 
 #### 2019-08-28 rev29
 * 共通属性として他の要素の属性を継承する inherits 属性を追加した
