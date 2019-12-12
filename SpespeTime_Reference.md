@@ -1,5 +1,5 @@
 # スペスペたいむの構文
-**rev34** &copy;anoyetta, 2018-2019
+*rev35*  
 
 ## ファイル属性
 ### \<timeline\>
@@ -530,6 +530,9 @@ float, 任意項目, 既定値0.01
 bool, 任意項目, 既定値true  
 このエレメントが有効か無効か。無効な場合はコメントと同じ扱いになる。
 
+### \<dump>
+トリガの動作を拡張する。このトリガが実行されるときに周囲の全ての Combatant の座標をログに出力する。a タグの配下でも使用できる。
+
 ### \<expressions>
 ```xml
 <!-- 1回目 横回転の定義 -->
@@ -1025,6 +1028,9 @@ model.SetTemp(string name, object value)
 ```
 
 ## 改訂履歴
+#### 2019-12-12 rev35
+* dump タグの説明を追加した
+
 #### 2019-12-11 rev34
 * table タグの説明を追加した
 
@@ -1134,3 +1140,5 @@ model.SetTemp(string name, object value)
 #### 2018-03-09 rev6
 * \#defineプリプロセッサの説明を追加した
 * {GLOBAL}の説明を追加した
+
+&copy;anoyetta, 2018-2019  
