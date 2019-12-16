@@ -226,7 +226,7 @@
 
 * **XML ドキュメント（0,0）でエラーが発生しました**<br>
   前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
-  設定ファイル(\*.xml、\*.config、\*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
+  [設定ファイル](https://github.com/anoyetta/ACT.Hojoring/wiki/FAQ-jp#Hojoring%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B)(\*.xml、\*.config、\*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
   ```
