@@ -2,7 +2,7 @@
 [ブログ]: https://www.anoyetta.com
 [Hojoring]: https://github.com/anoyetta/ACT.Hojoring
 [Discord]: https://discord.gg/n6Mut3F
-[OverlayPlugin]: https://github.com/RainbowMage/OverlayPlugin
+[OverlayPlugin]: https://github.com/ngld/OverlayPlugin
 [Kagerou]: https://github.com/hibiyasleep/kagerou
 [Ikegami]: https://github.com/hibiyasleep/ikegami
 [Kagami]: https://github.com/anoyetta-academy/kagami
@@ -62,7 +62,7 @@
 ### ◆Hojoringの設定ファイルはどこにありますか？
 * **基本設定**<br>
   `%appdata%\anoyetta\ACT`<br>
-  例）`C:\Users\Hojoring\AppData\Roaming\anoyetta`
+  例）`C:\Users\anoyetta\AppData\Roaming\anoyetta`
 
 * **モブリストやTTSDictionary、PCOrder**<br>
   `Hojoring\resources`<br>
@@ -74,7 +74,7 @@
 
 * **番外編：ACTの設定ファイル**<br>
   `%appdata%\Advanced Combat Tracker`<br>
-  例）`C:\Users\Hojoring\AppData\Roaming\Advanced Combat Tracker`
+  例）`C:\Users\anoyetta\AppData\Roaming\Advanced Combat Tracker`
 
 ### ◆Hojoringの設定ファイルを一括でバックアップする機能はありますか？
 * **プラグインの中に組み込まれています。**<br>
@@ -100,7 +100,8 @@
 
 ### ◆OverlayPlugin
 * **[OverlayPlugin]**<br>
-  開発者はRainbowMageさん。<br>
+  大本の開発者はRainbowMageさん。<br>
+  現在の最新版はngldさん。<br>
   Overlayを表示するために必要なプラグインの一つ。<br>
   主にDPS値を計るために使われる事が多い。
 
@@ -133,10 +134,10 @@
 
 ### ◆OverlayのDPS等が計測できない
 * **基本的にセットアップミスが疑わしいです。**<br>
-  [OverlayPlugin]()のGitHubを参照して下さい。
+  [OverlayPlugin]のGitHubを参照して下さい。
 
-  それでも解決しない場合は、anoyettaの[Discord]で問い合わせるか<br>
-  RainbowMageさんまたは、アドオン作成者に直接問い合わせて下さい。
+  それでも解決しない場合は、anoyettaの[Discord]の[#help-other](https://discordapp.com/channels/347997949109731328/647743075929817088)で問い合わせるか<br>
+  ngldさんまたは、アドオン作成者に直接問い合わせて下さい。
 
 ### ◆Overlayが表示されない
 * **Pluginは有効になっていますか？**<br>
@@ -220,9 +221,16 @@
 
 ### ◆Plugin init errorが表示される
 * **System.IO.FileNotFoundException**<br>
-  HojoringフォルダにあるBinフォルダおよび\*.dllを全て削除して最新版で上書きをして下さい。<br>
-  手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
-  ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+  いずれかの対応を取って下さい。<br>
+  * 古いOverlayPlugin.dllを使っている場合、最新の[OverlayPlugin]を使って下さい。<br>
+    ※Hibiyasleep版にngld版を上書きすると別の問題が発生するので、必ずHibiyasleep版は削除または待避して下さい。<br>
+  * HojoringフォルダにあるBinフォルダおよび\*.dllを全て削除して最新版で上書きをして下さい。<br>
+    手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
+    ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
+
+* **System.Windows.Markup.XamlParseException**<br>
+  `FFXIV_ACT_Plugin.dll`のロード順を一番最初に指定して下さい。<br>
+  必要な情報を読み取れていません。
 
 * **XML ドキュメント（0,0）でエラーが発生しました**<br>
   前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
