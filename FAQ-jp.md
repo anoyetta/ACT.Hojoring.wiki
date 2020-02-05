@@ -41,6 +41,10 @@
   - [ACTがメモリを占有してしまう](#ACTがメモリを占有してしまう)
   - [HojoringタブのHelpタブを見るとエラーが大量に出力されている](#HojoringタブのHelpタブを見るとエラーが大量に出力されている)
   - [Plugin init errorが表示される](#Plugin-init-errorが表示される)
+    - [System.IO.FileNotFoundException](#System.IO.FileNotFoundException)
+    - [System.Windows.Markup.XamlParseException](#System.Windows.Markup.XamlParseException)
+    - [System.InvalidOperationException](#System.InvalidOperationException)
+
 
 * お問い合わせ先につて
   - [お問い合わせ先はこちら](#お問い合わせ先はこちら)
@@ -220,7 +224,8 @@
   ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
 ### ◆Plugin init errorが表示される
-* **System.IO.FileNotFoundException**<br>
+
+* **System.IO.FileNotFoundException**  
   いずれかの対応を取って下さい。<br>
   * 古いOverlayPlugin.dllを使っている場合、最新の[OverlayPlugin]を使って下さい。<br>
     ※Hibiyasleep版にngld版を上書きすると別の問題が発生するので、必ずHibiyasleep版は削除または待避して下さい。<br>
@@ -228,11 +233,12 @@
     手動アップデート手順はHojoringの[Wiki](./Home)のインストール手順を参考に最新リリースで丸ごと上書きすればOKです。<br>
     ※手動でアップデートをする際は、必ずACTを終了させた上で行って下さい。
 
-* **System.Windows.Markup.XamlParseException**<br>
+* **System.Windows.Markup.XamlParseException**  
   `FFXIV_ACT_Plugin.dll`のロード順を一番最初に指定して下さい。<br>
   必要な情報を読み取れていません。
 
-* **XML ドキュメント（0,0）でエラーが発生しました**<br>
+* **System.InvalidOperationException**  
+  `(XML ドキュメント（0,0）でエラーが発生しました)`  
   前回ACT終了処理が正しく終了できず、一部の設定ファイルが破損した可能性があります。<br>
   [設定ファイル](https://github.com/anoyetta/ACT.Hojoring/wiki/FAQ-jp#Hojoring%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B)(\*.xml、\*.config、\*.cshtml)をテキストエディタで開き、1行目を確認してください。<br>
   ```xml
