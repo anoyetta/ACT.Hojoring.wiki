@@ -44,6 +44,7 @@
     - [System.IO.FileNotFoundException](#SystemIOFileNotFoundException)
     - [System.Windows.Markup.XamlParseException](#SystemWindowsMarkupXamlParseException)
     - [System.InvalidOperationException](#SystemInvalidOperationException)
+    - [Newtonsoft.Json.JsonSerializationException](#NewtonsoftJsonJsonSerializationException)
 
 
 * お問い合わせ先につて
@@ -254,6 +255,12 @@
   自動バックアップ先：`%appdata%\anoyetta\ACT\backup`
 
   ![Plugin_init_error_System_InvalidOperationException.png](./images/Plugin_init_error_System_InvalidOperationException.png)
+
+* #### **Newtonsoft.Json.JsonSerializationException**  
+
+  古いOverlayPlugin.dllを使っている場合、最新の[OverlayPlugin]を使って下さい。<br>
+  ※Hibiyasleep版にngld版を上書きすると別の問題が発生するので、必ずHibiyasleep版は削除または待避して下さい。<br>
+  
 
 ## ～ お問い合わせ先 ～
 
