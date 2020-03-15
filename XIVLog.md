@@ -3,7 +3,7 @@
 ## 概要
 Hojoring独自のログ出力と自動録画機能です。  
 
-## Text Log  
+## Text Log
 Hojoring独自のログファイルを出力して自動的に保存する機能です。  
 このログファイルを基にTimelineのたたき台を作ることが出来ます。  
   * Output directory  
@@ -39,13 +39,13 @@ Hojoring独自のログファイルを出力して自動的に保存する機能
       - Start Recording Key / Stop Recording Key  
         Windows Game DVR, NVIDIA Shadow Play, などのショートカットキーを設定してください。  
         デフォルトでは Windows Game DVR のショートカットキーを設定してあります  
-  * Use SLOBS-RPC
+  * Use SLOBS-RPC  
     Streamlabs OBS(SLOBS)を使う場合はこちらの設定を使って下さい。  
     ショートカット機能では正しく動作しないので、RPC APIを使って動作させます。  
     OBSにはRPCが搭載されていません。また、ショートカットでも正しく動作しません。  
 
-      - SLOBSのRPCサーバを有効にする。
-        1. SLOBSを起動する。
+      - SLOBSのRPCサーバを有効にする。  
+        1. SLOBSを起動する。  
         2. [設定] -> [リモートコントロール] -> 表示されたQRコードをクリックする。  
         ![SLOB-RPC.png](./images/SLOB-RPC.png)  
         3. ファイアーウォールの許可を求められるので許可する。  
