@@ -16,7 +16,7 @@
 * [anoyetta's SpecialSpellTimer](https://github.com/anoyetta/spespetime)
 
 ## Releases
-* **[Lastest release](https://github.com/anoyetta/ACT.Hojoring/releases/latest)**
+* **[Latest release](https://github.com/anoyetta/ACT.Hojoring/releases/latest)**
 * [pre-release](https://github.com/anoyetta/ACT.Hojoring/releases)
 
 ## FAQ
