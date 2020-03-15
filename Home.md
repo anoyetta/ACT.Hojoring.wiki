@@ -10,6 +10,8 @@
 * [UltraScouter](./UltraScouter)
 * [TTSYukkuri](./Yukkuri)
     * [Setup DISCORD BOT](./DISCORD-BOT)
+* [XIVLog](./XIVLog)  
+    (録画機能もXIVLogを参照)
 
 ## Usage
 * [Examples for SpecialSpellTimer](./SpecialSpellTimer_Examples)
