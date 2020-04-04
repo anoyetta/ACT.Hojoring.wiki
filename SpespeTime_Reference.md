@@ -5,20 +5,20 @@
 <details>
 <summary>ファイル属性</summary>
 
-  - [timeline](#\<timeline\>)
-  - [name](#\<name>)
-  - [rev, description, author](#\<rev>,-\<description>,-\<author>)
-  - [license](#\<license>)
-  - [zone](#\<zone>)
-  - [local](#\<local>)
+  - [timeline](#timeline)
+  - [name](#name)
+  - [rev, description, author](#rev-description-author)
+  - [license](#license)
+  - [zone](#zone)
+  - [local](#local)
 </details>
 
 <details>
 <summary>タイムライン制御</summary>
 
-  - [entry](#\<entry>)
-  - [start](#\<start>)
-  - [a](#\<a>-Activity)
+  - [entry](#entry)
+  - [start](#start)
+  - [a](#a-Activity)
     <details>
     <summary>属性</summary>
 
@@ -40,7 +40,7 @@
       - icon
       - enable
     </details>
-  - [t](#\<t>-Trigger)
+  - [t](#t-Trigger)
     <details>
     <summary>属性</summary>
 
@@ -63,7 +63,7 @@
       - args
       - exec-hidden
       - enabled
-      - [load](#\<load>)
+      - [load](#load)
         <details>
         <summary>属性</summary>
 
@@ -71,7 +71,7 @@
           - truncate
           - enabled
         </details>
-      - [v-notice](#\<v-notice>-Visual-Notice)
+      - [v-notice](#v-notice-Visual-Notice)
         <details>
         <summary>属性</summary>
 
@@ -88,7 +88,7 @@
           - job-icon
           - enabled
         </details>
-      - [i-notice](#\<i-notice>-Image-Notice)
+      - [i-notice](#i-notice-Image-Notice)
         <details>
         <summary>属性</summary>
 
@@ -102,13 +102,13 @@
           - top
           - enabled
         </details>
-      - [p-sync](#\<p-sync>-Position-Sync)
+      - [p-sync](#p-sync-Position-Sync)
         <details>
         <summary>属性</summary>
 
           - interval
           - enabled
-          - [combatant](#\<combatant>)
+          - [combatant](#combatant)
             <details>
             <summary>属性</summary>
 
@@ -118,19 +118,19 @@
               - enabled
             </details>
           - dump
-          - [expressions](#\<expressions>)
+          - [expressions](#expressions)
             <details>
             <summary>属性</summary>
 
               - enabled
-              - [pre](#\<pre>)
+              - [pre](#pre)
                 <details>
                 <summary>属性</summary>
 
                   - name
                   - value
                   - count
-                  - [set](#\<set>)
+                  - [set](#set)
                     <details>
                     <summary>属性</summary>
 
@@ -140,7 +140,7 @@
                       - count
                       - ttl
                     </details>
-                - [table](#\<table>)
+                - [table](#table)
                   <details>
                   <summary>属性</summary>
 
@@ -152,21 +152,21 @@
             </details>
         </details>
     </details>
-  - [s](#\<s>-Subroutine)
+  - [s](#s-Subroutine)
     <details>
     <summary>属性</summary>
 
       - 子要素
       - name
       - enabled
-      - [import](#\<import>)
+      - [import](#import)
         <details>
         <summary>属性</summary>
 
           - source
           - enabled
         </details>
-      - [default](#\<default>)
+      - [default](#default)
         <details>
         <summary>属性</summary>
 
