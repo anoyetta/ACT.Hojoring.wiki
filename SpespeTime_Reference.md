@@ -1,8 +1,205 @@
 # スペスペたいむの構文
-*rev35*  
+*rev36*  
+
+## 目次
+<details>
+<summary>ファイル属性</summary>
+
+  - [timeline](#\<timeline>)
+  - [name](#\<name>)
+  - [rev, description, author](#\<rev>,-\<description>,-\<author>)
+  - [license](#\<license>)
+  - [zone](#\<zone>)
+  - [local](#\<local>)
+</details>
+
+<details>
+<summary>タイムライン制御</summary>
+
+  - [entry](#\<entry>)
+  - [start](#\<start>)
+  - [a](#\<a>-Activity)
+    <details>
+    <summary>属性</summary>
+
+      - name
+      - inherits
+      - time
+      - text
+      - sync
+      - sync-s
+      - sync-e
+      - goto
+      - call
+      - notice
+      - notice-d
+      - notice-o
+      - notice-vol
+      - notice-sync
+      - style
+      - icon
+      - enable
+    </details>
+  - [t](#\<t>-Trigger)
+    <details>
+    <summary>属性</summary>
+
+      - name
+      - inherits
+      - no
+      - text
+      - sync
+      - sync-count
+      - sync-interval
+      - goto
+      - call
+      - notice
+        - auto
+      - notice-d
+      - notice-o
+      - notice-vol
+      - notice-sync
+      - exec
+      - args
+      - exec-hidden
+      - enabled
+      - [load](#\<load>)
+        <details>
+        <summary>属性</summary>
+
+          - target
+          - truncate
+          - enabled
+        </details>
+      - [v-notice](#\<v-notice>-Visual-Notice)
+        <details>
+        <summary>属性</summary>
+
+          - inherits
+          - text
+          - duration
+          - duration-visible
+          - delay
+          - stack-visible
+          - sync-to-hide
+          - order
+          - style
+          - icon
+          - job-icon
+          - enabled
+        </details>
+      - [i-notice](#\<i-notice>-Image-Notice)
+        <details>
+        <summary>属性</summary>
+
+          - inherits
+          - image
+          - duration
+          - delay
+          - sync-to-hide
+          - scale
+          - left
+          - top
+          - enabled
+        </details>
+      - [p-sync](#\<p-sync>-Position-Sync)
+        <details>
+        <summary>属性</summary>
+
+          - interval
+          - enabled
+          - [combatant](#\<combatant>)
+            <details>
+            <summary>属性</summary>
+
+              - name
+              - x,y,z
+              - tolerance
+              - enabled
+            </details>
+          - dump
+          - [expressions](#\<expressions>)
+            <details>
+            <summary>属性</summary>
+
+              - enabled
+              - [pre](#\<pre>)
+                <details>
+                <summary>属性</summary>
+
+                  - name
+                  - value
+                  - count
+                  - [set](#\<set>)
+                    <details>
+                    <summary>属性</summary>
+
+                      - name
+                      - value
+                      - toggle
+                      - count
+                      - ttl
+                    </details>
+                - [table](#\<table>)
+                  <details>
+                  <summary>属性</summary>
+
+                    - method
+                    - table
+                    - cols
+                  </details>
+                </details>
+            </details>
+        </details>
+    </details>
+  - [s](#\<s>-Subroutine)
+    <details>
+    <summary>属性</summary>
+
+      - 子要素
+      - name
+      - enabled
+      - [import](#\<import>)
+        <details>
+        <summary>属性</summary>
+
+          - source
+          - enabled
+        </details>
+      - [default](#\<default>)
+        <details>
+        <summary>属性</summary>
+
+          - target-element
+          - target-attr
+          - value
+          - enabled
+        </details>
+    </details>
+</details>
+<details>
+<summary>Razorの構文</summary>
+
+  - [Zoneの判定](#Zoneの判定)
+  - [JObの判定](#Jobの判定)
+  - [Roleの判定](#Roleの判定)
+  - [JSONの読込み](#JSONの読込み)
+  - [Include](#Include)
+  - [環境変数の操作](#環境変数の操作)
+    <details>
+    <summary>環境変数</summary>
+
+    - [環境変数の参照](#環境変数の参照)
+      - [Razor構文での参照](#Razor構文での参照)
+      - [各種タグでの参照](#各種タグでの参照)
+    - [環境変数の編集](#環境変数の編集)
+    </details>
+</details>
+
+Ξ [改訂履歴](#改訂履歴) Ξ
 
 ## ファイル属性
-### \<timeline\>
+### \<timeline>
 ルート要素
 
 ```xml
@@ -1028,6 +1225,9 @@ model.SetTemp(string name, object value)
 ```
 
 ## 改訂履歴
+#### 2020-04-04 rev36
+* 目次を追加した
+
 #### 2019-12-12 rev35
 * dump タグの説明を追加した
 
@@ -1141,4 +1341,4 @@ model.SetTemp(string name, object value)
 * \#defineプリプロセッサの説明を追加した
 * {GLOBAL}の説明を追加した
 
-&copy;anoyetta, 2018-2019  
+&copy;anoyetta, 2018-2020  
