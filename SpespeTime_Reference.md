@@ -166,15 +166,16 @@
           - source
           - enabled
         </details>
-      - [default](#default)
-        <details>
-        <summary>属性</summary>
+    </details>
+  - [default](#default)
+    <details>
+    <summary>属性</summary>
 
-          - target-element
-          - target-attr
-          - value
-          - enabled
-        </details>
+      - enum
+      - target-element
+      - target-attr
+      - value
+      - enabled
     </details>
 </details>
 <details>
