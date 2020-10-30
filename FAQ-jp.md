@@ -22,12 +22,12 @@
   - [Hojoringの設定ファイルを一括でバックアップする機能はありますか](#Hojoringの設定ファイルを一括でバックアップする機能はありますか)
 
 * 関連プラグインについて
-  - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
-  - [ngld/OverlayPlugin](#ngld/OverlayPlugin)
+  - [ravahn/FFXIV_ACT_Plugin](#ravahnFFXIV_ACT_Plugin)
+  - [ngld/OverlayPlugin](#ngldOverlayPlugin)
 
 * 動作不良が確認されているプラグイン 
-  - [RainbowMage/OverlayPlugin](#RainbowMage_OverlayPlugin) 
-  - [Elysia-ff/FFXIV_RotationHelper](#Elysia-ff_FFXIV_RotationHelper) 
+  - [RainbowMage/OverlayPlugin](#RainbowMageOverlayPlugin) 
+  - [Elysia-ff/FFXIV_RotationHelper](#Elysia-ffFFXIV_RotationHelper) 
 
 * トラブルシューティング
   - [FFXIVのアップデートが入ってACTやHojoringが動作しなくなった](#FFXIVのアップデートが入ってACTやHojoringが動作しなくなった)
@@ -96,7 +96,7 @@
 
 ## ～ 関連プラグインについて ～
 
-### ◆FFXIV_ACT_Plugin
+### ◆ravahn/FFXIV_ACT_Plugin
 * **非常に重要なプラグイン**  
   開発者はravahnさん。  
   非常にコンスタンスにアップデートをしてくれています。  
@@ -108,7 +108,7 @@
   - [FFXIV_ACT_Plugin の FAQ](https://gist.github.com/ngld/e2217563bbbe1750c0917217f136687d)
   - [Discord](https://discord.gg/ahFKcmx)
 
-### ◆OverlayPlugin
+### ◆ngld/OverlayPlugin
 * **[OverlayPlugin]**  
   大本の開発者はRainbowMageさん。  
   現在の最新版はngldさん。  
