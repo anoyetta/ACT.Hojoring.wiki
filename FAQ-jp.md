@@ -97,7 +97,7 @@
 ## ～ 関連プラグインについて ～
 
 ### ◆ravahn/FFXIV_ACT_Plugin
-* **非常に重要なプラグイン**  
+* **FFXIVでACTを使う為に必要なメインプラグイン**  
   開発者はravahnさん。  
   非常にコンスタンスにアップデートをしてくれています。  
   FFXIVとACTを連携するために必要で、各種プラグインはこのプラグインなくして動作しないと言っても過言でありません。  
@@ -109,7 +109,7 @@
   - [Discord](https://discord.gg/ahFKcmx)
 
 ### ◆ngld/OverlayPlugin
-* **[OverlayPlugin]**  
+* **オーバーレイを表示する為のサブプラグイン**  
   大本の開発者はRainbowMageさん。  
   現在の最新版はngldさん。  
   Overlayを表示するために必要なプラグインの一つ。  
