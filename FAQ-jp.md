@@ -25,9 +25,9 @@
   - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
   - [ngld/OverlayPlugin](#ngld/OverlayPlugin)
 
-* 動作不良が確認されているプラグイン
-　- [RainbowMage/OverlayPlugin](#RainbowMage/OverlayPlugin)
-　- [Elysia-ff/FFXIV_RotationHelper](#Elysia-ff/FFXIV_RotationHelper)
+* 動作不良が確認されているプラグイン 
+　- [RainbowMage/OverlayPlugin](#RainbowMage/OverlayPlugin) 
+　- [Elysia-ff/FFXIV_RotationHelper](#Elysia-ff/FFXIV_RotationHelper) 
 
 * トラブルシューティング
   - [FFXIVのアップデートが入ってACTやHojoringが動作しなくなった](#FFXIVのアップデートが入ってACTやHojoringが動作しなくなった)
