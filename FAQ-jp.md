@@ -23,7 +23,11 @@
 
 * 関連プラグインについて
   - [FFXIV_ACT_Plugin](#FFXIV_ACT_Plugin)
-  - [OverlayPlugin](#OverlayPlugin)
+  - [ngld/OverlayPlugin](#ngld/OverlayPlugin)
+
+* 動作不良が確認されているプラグイン
+　- [RainbowMage/OverlayPlugin](#RainbowMage/OverlayPlugin)
+　- [Elysia-ff/FFXIV_RotationHelper](#Elysia-ff/FFXIV_RotationHelper)
 
 * トラブルシューティング
   - [FFXIVのアップデートが入ってACTやHojoringが動作しなくなった](#FFXIVのアップデートが入ってACTやHojoringが動作しなくなった)
@@ -123,6 +127,19 @@
   - [Kagami]  
     発案者はramさんで開発者はanoyetta。  
     スキル回しを見やすく表示します。
+
+## ～ 動作不良が確認されているプラグイン ～
+
+### ◆RainbowMage/OverlayPlugin
+　2015年12月08日に開発が終了したプラグイン。
+　FFXIVに関するプラグイン全般に影響を及ぼす事が確認されています。
+　動作保証出来ない為、ngld版のOverlayPluginに切り替えて下さい。
+
+### ◆Elysia-ff/FFXIV_RotationHelper
+　2019年11月09日に開発が終了したプラグイン。
+　Hojoringに関するプラグイン全般に影響を及ぼす事が確認されました。(至2020年10月30日)
+　動作保証出来ない為、当該プラグインの利用を停止し手下さい。
+　※当該プラグイン利用停止後、ACT再起動が必要です。
 
 ## ～ トラブルシューティング ～
 
