@@ -885,7 +885,7 @@ double, 任意項目, 既定値-1 (無限大)
 **Delete**
 ```json
 {
-  "method" : "Update",
+  "method" : "Delete",
   "table" : "TEST",
   "cols" : [
     {
