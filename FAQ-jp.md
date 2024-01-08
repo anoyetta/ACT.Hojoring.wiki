@@ -133,13 +133,17 @@
 ### ◆RainbowMage/OverlayPlugin
   2015年12月08日に開発が終了したプラグイン。  
   FFXIVに関するプラグイン全般に影響を及ぼす事が確認されています。  
-  動作保証出来ない為、ngld版のOverlayPluginに切り替えて下さい。  
+  動作保証出来ない為、ngld版のOverlayPluginに切り替えて下さい。
+
+　OverlayPluginは開発体制の変更がありました 現在はこちらが使用されています [OverlayPlugin/OverlayPlugin](https://github.com/OverlayPlugin/OverlayPlugin)
 
 ### ◆Elysia-ff/FFXIV_RotationHelper
   2019年11月09日に開発が終了したプラグイン。  
   Hojoringに関するプラグイン全般に影響を及ぼす事が確認されました。(2020年10月30日)  
   動作保証出来ない為、当該プラグインの利用を停止して下さい。  
   ※当該プラグイン利用停止後、ACT再起動が必要です。  
+
+　開発が再開されていました このバージョン以降であればHojoringに干渉しません [v3.2.0.0](https://github.com/Elysia-ff/FFXIV_RotationHelper/releases/tag/v3.2.0.0)
 
 ## ～ トラブルシューティング ～
 
